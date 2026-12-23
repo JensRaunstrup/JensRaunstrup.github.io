@@ -117,6 +117,15 @@ changed to just be the value defined at the top or if its better practice to do 
     color: gray;
 }
 
+.notesTableOfContents p {
+    text-decoration: underline;
+    color: gray;
+}
+
+.notesTableOfContents a, .notesTableOfContents p {
+    font-size: 1.1rem;
+}
+
 /*table of contents clickable text hover effect. Applies color change and underline*/
 .notesTableOfContents a:hover {
     color: darkgray;
@@ -572,7 +581,7 @@ h3 {
         position: fixed;
         top: 10%;
         left: 2%;
-        /* width: 17%; */
+        width: 20%;
         line-height: 1.9rem;
     }
   }
