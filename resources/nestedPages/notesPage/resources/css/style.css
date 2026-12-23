@@ -580,7 +580,7 @@ h3 {
     .notesTableOfContents {
         position: fixed;
         top: 10%;
-        left: 2%;
+        left: 0%;
         width: 20%;
         line-height: 1.9rem;
     }
