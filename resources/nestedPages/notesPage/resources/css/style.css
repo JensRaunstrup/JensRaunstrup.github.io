@@ -3,24 +3,40 @@
 
 @import url('https://fonts.googleapis.com/css2?family=Gabarito&family=Lato&family=Rubik&display=swap');
 
-/* Define the light theme (default) */
+
+
+/*light and dark mode functions css themes declaration defined here so they can be received in javascript programs later. */
+
+/*note: dont think i understand the -- decleration. maybe that makes it so each elevment becomes whats deinfed? or are we making a variable here?*/
+/*it looks like the body */
+
+/*note: shouldnt the body be declared before root or is it because the body code runs and 
+it cant run if text-color is not defined so we assign it 2 possible values first?*/
+
+/* Define the light theme (its the default theme, hence the :root declaration) */
 :root {
     --bg-color: white; /* Background color */
     --text-color: black; /* Text color */
-  }
+}
   
-  /* Define the dark theme */
-  .dark-theme {
+/* Define the dark theme */
+.dark-theme {
     --bg-color: black; /* Background color */
     --text-color: white; /* Text color */
-  }
-  /* Apply the theme colors to the body element */
-  body {
+}
+
+/* Apply the theme colors to the body element */
+body {
     background-color: var(--bg-color);
     color: var(--text-color);
-  }
+}
+
+
+
+
 
 /* general css section */
+/*css for entire page. apply font, margin, padding and align text center*/
 body {
     font-family: 'Rubik', sans-serif;
     margin: 0px 0px 0px 0px;
@@ -28,12 +44,19 @@ body {
     text-align: center;
 }
 
+/*make sure each div breaks a word to a new page. */
+/*unsure why the display needs to be block. i feel that flex is often better?*/
 div {
     word-wrap: break-word; /* Internet Explorer 5.5+ */
     display: block;
 }
 
-/* header section */
+
+
+
+
+/* header section. make header black, centered with even space and some margin from the top.  */
+/*unsure if the text needs to wrap. maybe that line can be deleted?*/
 header {
     display: flex;
     justify-content: space-evenly;
@@ -43,15 +66,22 @@ header {
     align-items: center;
 }
 
+/*top navigation menu "notes" element. give it text underline because its the active page*/
 .notesHeader {
     border-bottom: 2px solid black;
 }
 
+/*defining space between each clickable element in the header.*/
 header a {
     padding: 0px 20px 0px 20px;
 }
 
-/* dark mode div section */
+
+
+
+
+
+/* container for button that applies dark mode. */
 .DMDiv {
     display: flex;
     justify-content: space-evenly;
@@ -59,39 +89,176 @@ header a {
     margin: 0px;
   }
 
-/* dark mode section */
-.dark-mode {
-    background-color: black;
-    color: white;
-}
-
-.dark-mode-header {
-    background-color: black;
-    color: white;
-    border-bottom: none;
-    border-bottom: 2px solid white;
-}
-
 /* dark mode div elements section */
 .DMDiv p, .DMDiv label {
-    margin: 0px 30px 0px 30px;
+    /*dont know if this can be removed.*/
+/*     margin: 0px 30px 0px 30px; */
 }
 
-/* projects list section */
-.projectsList div {
-    background-color: gainsboro;
+/*note: im not sure if the two areas below with background color can be 
+changed to just be the value defined at the top or if its better practice to do this with javascript?*/
+
+
+
+
+
+/* table of contents */
+
+/* table of contents css. status: not finished */
+.notesTableOfContents {
+    list-style-type: none; /* Remove bullets */
+    padding: 0; /* Remove padding to make list items centered */
+    margin: 0; /* Remove margins to make list items centered*/
+}
+
+/*table of contents clickable text color css*/
+.notesTableOfContents a {
+    color: gray;
+}
+
+/*table of contents clickable text hover effect. Applies color change and underline*/
+.notesTableOfContents a:hover {
+    color: darkgray;
+    text-decoration: underline;
+}
+
+/*add space so user on click in navigation menu. jumps a little above desired element. For more visual appeal.*/
+.subjectsList__subjectContainer {
+    scroll-margin-top: 50px;
+}
+
+
+
+
+
+/*css for the subjects area */
+/*make sure subjectlist, container, buttons container, buttons. are all centered vertically and horizontally. */
+.subjectsList, 
+.subjectsList__subjectContainer, 
+.subjectsList__subjectContainer__subjectButtonsContainer, 
+.subjectsList__subjectContainer__subjectButtonsContainer__subjectButton {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    align-content: center;
+}
+
+
+
+/*subjectslist and each subjectcontainer css, define that they go straight doww. So there is only one subject per line. 
+(NOT applied to subjects buttons)*/
+.subjectsList, 
+.subjectsList__subjectContainer {
+    flex-direction: column;
+}
+
+
+
+/* subject container css. define that they each have a dotted border*/
+.subjectsList__subjectContainer {
+    flex-direction: column;
+    border: dotted;
+    border-radius: 2rem;
+    width: 90%;
+    height: auto;
+    padding-top: 20px !important;
     padding: 0.25rem;
-    margin: auto;
+    margin: 2rem 0rem;
+    /*note: i think the two lines below are unnecessary*/
+    /* 
     margin-top: 2rem;
     margin-bottom: 2rem;
-    border: none;
-    color: black;
-    border-radius: 2rem;
+    */
 }
 
-/* spacing on projectsList text */
 
 
+/*container for multiple subjectbuttons css. define that each button container should have some space below them.
+and wrap overflowing buttons to the next line below.*/
+.subjectsList__subjectContainer__subjectButtonsContainer {
+    /*i think these lines are unnecessary*/
+    flex-direction: column;
+
+    width: 90%;
+    /*
+    height: auto;
+    */
+    flex-wrap: wrap;
+    margin-bottom: 1rem;
+    padding: 0rem 1.5rem;
+    
+}
+
+
+
+.subjectsList__subjectContainer__subjectButtonsContainer p {
+    margin-bottom: 0.5rem;
+    margin-top: 2rem;
+    line-height: 1.7rem;
+}
+
+
+
+/*clickable subjectbutton css. define their size. and make it so words go to a new line. also give it a background. */
+.subjectsList__subjectContainer__subjectButtonsContainer__subjectButton {
+    /*button image background */
+    background-image: url("../images/lightBlackPaper.avif");
+    /*change this to change size of buttons*/
+    width: 42%;
+    height: 64px;
+    padding: 0.25rem;
+    /*
+    margin: 0px 10px 0px 10px;
+    margin: auto;
+    */
+    margin: 0.5rem 1rem 1rem 1rem;
+    word-wrap: anywhere;
+    border: solid 2px gray;
+    border-radius: 1.3rem;
+/*..............*/
+}
+
+
+
+
+
+
+
+/* subject hover and click effects */
+.subjectsList__subjectContainer__subjectButtonsContainer__subjectButton:hover {
+    filter: grayscale(100%);
+    filter: brightness(80%);
+}
+
+.subjectsList__subjectContainer__subjectButtonsContainer__subjectButton:active {
+    -webkit-tap-highlight-color: transparent;
+}
+
+
+
+/*text in clicakble subjectbuttons css. define it to be centered and its size and padding.*/
+.subjectsList__subjectContainer__subjectButtonsContainer__subjectButton__buttonText {
+    align-items: center;
+    justify-content: center;
+    font-size: 1.2rem;
+    font-weight: 600;
+    padding: 0px 10px;
+}
+
+/*define that any text in the buttons and their child elements shoudl ahve a white text color*/
+/*note: maybe this shoudl be changed in case of the darkmode change later on.*/
+.subjectsList a {
+    color: white;
+}
+
+
+
+
+
+
+/*note: old code commented out maybe relevant for size of clickable buttons. maybe not.*/
+/* projectlist text spacing */
+/*
 .fotomatic p, .teaCozy p, .colmarAcademy p, .grundforløbsPrøve p, .excursion p, .htmlAndCssCheatsheet p, .websiteDesignSystem p,
  .briansGarage p, .briansGym p, .numberGuesserSite p {
     margin: 0px;
@@ -104,69 +271,72 @@ header a {
     padding-top: 1.8rem;
     padding-bottom: 1.8rem;
 }
+    */
+
+
+
+
 
 /* button section */
+
 .button, .whiteButton {
     background-color: black;
+    color: white;
     border: solid rgb(104, 104, 104);
     border-width: 0.2rem;
     padding: 1rem 1rem 1rem 1rem;
     border-radius: 0.5rem;
     margin-bottom: 1rem;
     display: inline-block;
-    color: white;
+/*    ..........*/
 }
 
 /* white button */
 
 
+
+
 /* links in buttons section */
+/* note: what are the 2 class declerations below? */
+/* define that each clickable link does not have an underline. also that they have a normal size and the colour black. */
 a {
     color: black;
     font-size: 1rem;
     text-decoration: none;   
 }
 
+
 .button:hover {
     background-color: white;
     color: black
 }
 
+.dark-mode {
+    background-color: black;
+    color: white;
+}
+
+/*button class for when darkmode is enabled. this class is applied with javascript code in script file*/
 .dark-mode-button {
     background-color: white;
     color: black;
 }
 
+/*button hover class for when darkmode is enabled and button is hovered.*/
 .dark-mode-button:hover {
     background-color: black;
     color: white;
 }
 
-/* img section */
-.fotomatic:hover, .teaCozy:hover, .colmarAcademy:hover, .grundforløbsPrøve:hover, .excursion:hover, .htmlAndCssCheatsheet:hover, .websiteDesignSystem:hover,
- .briansGarage:hover, .briansGym:hover, .numberGuesserSite:hover, .blenderProjects:hover, .rouletteGame:hover, .sqlUsageFunnels:hover {
-    filter: grayscale(100%);
+/*
+.dark-mode-bTUT {
+    color: rgb(167, 167, 167);
 }
+*/
 
-.fotomatic:active, .teaCozy:active, .colmarAcademy:active, .grundforløbsPrøve:active, .excursion:active, .htmlAndCssCheatsheet:active, .websiteDesignSystem:active,
- .briansGarage:active, .briansGym:active, .numberGuesserSite:active, .blenderProjects:active, .rouletteGame:active, .sqlUsageFunnels:active {
-    -webkit-tap-highlight-color: transparent;
-}
 
-.projectsList .htmlAndCssCheatsheet:hover, .websiteDesignSystem:hover, .numberGuesserSite:hover, .rouletteGame:hover, .sqlUsageFunnels:hover {
-    filter: brightness(80%);
-}
-
-.projectsList a {
-    color: white;
-    text-shadow: 2px 2px 4px black;
-}
-
-.htmlAndCssCheatsheet a, .websiteDesignSystem a, .numberGuesserSite a {
-    text-shadow: 2px 2px 4px black;
-}
-
-.numberGuesserH31 {
+/*note: i think this is old code*/
+/* .numberGuesserH31 {
     margin-bottom: 0px;
 }
 
@@ -181,64 +351,36 @@ a {
 .numberGuesserH32 h3 {
     padding-top: 0px;
 }
+ */
 
-.projectsList .fotomatic {
-    background: darkgray;
-    background-image: url("../images/fotomatic.jpg");
-}
 
-.projectsList .teaCozy {
-    background-image: url("../images/teacozy.webp");
-}
 
-.projectsList .colmarAcademy {
-    background-image: url("../images/colmarCademy.jpg");
-}
-
-.projectsList .grundforløbsPrøve {
-    background-image: url("../images/eventCentrum.png");
-}
-
-.projectsList .excursion {
-    background-image: url("../images/excursion2.webp");
-}
-
-.projectsList .htmlAndCssCheatsheet {
-    background-image: url("../images/lightBlackPaper.avif");
-}
-
-.projectsList .websiteDesignSystem {
-    background-image: url("../images/lightBlackPaper.avif");
-}
-
-.projectsList .briansGarage {
-    background-image: url("../images/briansGarage.jpg");
-}
-
-.projectsList .briansGym {
-    background-image: url("../images/briansGym.avif");
-}
-
-.projectsList .numberGuesserSite {
-    background-image: url("../images/lightBlackPaper.avif");
-}
-
-.projectsList .rouletteGame {
-    background-image: url("../images/lightBlackPaper.avif"); 
-}
-
-.projectsList .sqlUsageFunnels {
-    background-image: url("../images/lightBlackPaper.avif");
-}
-
-.projectsList .blenderProjects {
-    background-image: url("../images/Rocket\ Rodeo.png");
+h3 {
+    margin-bottom: 1rem;
 }
 
 
 
-/* below taken from w3 schools */
 
+/* dark mode enabled, change background css*/
+.dark-mode {
+    background-color: black;
+    color: white;
+}
+
+/* dark mode enabled, change header css*/
+.dark-mode-header {
+    background-color: black;
+    color: white;
+    border-bottom: none;
+    border-bottom: 2px solid white;
+}
+
+
+
+/* header button that toggles darkmode and its css. The button is placed in the header of the website */
+
+/*Below taken from w3 schools */
 .button1 {
     border: none;
     color: white;
@@ -260,14 +402,25 @@ a {
     background-color: white;
     color: black;
     border: 2px solid #555555;
-  }
-  
-  .button1:hover {
+}
+
+.button1:hover {
     background-color: #555555;
     color: white;
-  }
+}
+/* w3 schools end*/
 
-  /* w3 schools end*/
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -297,24 +450,57 @@ a {
 
 /* media queries for phones */
 @media only screen and (min-width: 600px) {
-    .projectsList div {
-        width: 60%;
-        height: auto;
-    }
     body {
         margin: 0px 250px 0px 250px;
     }
+/*
+        .subjectsList .subjectSmallContainer {
+        width: 90%;
+        height: auto;
+        display: flex;
+    }
+
+    .subjectsList .subjectSmallButton {
+        margin: 0px 10px 0px 10px;
+    }
+        */
+        /*
+    .subjectsList__subjectContainer__subjectButtonsContainer__subjectButton__buttonText {
+        font-size: 1rem;
+        font-weight: 400;
+    }
+        */
 }
 
 @media only screen and (max-width: 600px) {
     div {
         margin: 2% 2% 2% 2%;
     }
-    /*
+
+    .subjectsList__subjectContainer__subjectButtonsContainer a  {
+        width: 90%;
+    }
+    .subjectsList__subjectContainer__subjectButtonsContainer__subjectButton__buttonText {
+        font-size: 1rem;
+    }
+        /*
     div {
         margin: 20% 2% 20% 2%;
     }
     */
+
+    .subjectsList__subjectContainer__subjectButtonsContainer p {
+        margin-top: 0rem;
+    }
+    .subjectsList__subjectContainer__subjectButtonsContainer__subjectButton {
+        margin: 0rem 0rem 2.5rem 0rem;
+    }
+    .subjectsList__subjectContainer__subjectButtonsContainer {
+        margin-bottom: 1rem;
+    }
+    .subjectsList__subjectContainer h3 {
+        margin-bottom: 0rem;
+    }
 }
 
 @media only screen and (min-width: 730px) {
@@ -338,8 +524,11 @@ a {
     }
 }
 
+
+
 /* media queries for desktop */
   @media only screen and (min-width: 600px) {
+    
     /* bigger projects section */
     .biggerProjects li {
         font-size: 1.5rem;
@@ -371,22 +560,46 @@ a {
     p {
         font-size: 1.3rem;
     }
-    /* programming logos at end of page*/
-    .programmingLogos {
-        justify-content: center;
+
+    ul a {
+        font-size: 1.3rem;
+
     }
+/* 
+    ul.notesNavigation li {
+        margin: 5px;
+    }
+
+    .fagOverskrift {
+        margin: 0px;
+        padding: 10px;
+    }
+
+    #biologi h3 {
+        margin: 0px;
+        padding: 10px;
+    }
+
+    .subjectsList__subjectContainer__fagOverskrift {
+    margin: 0px;
+    padding: 10px;
+}
+     */
+
+
+
 }
 
     /* media query for tablet. */
     @media only screen and (min-width: 600px) and (max-width: 780px) {
-        .miniBody {
+        .webpageBodyContainer {
             margin-left: 0px;
             margin-right: 0px;
         }
     }
 
     @media only screen and (min-width: 780px) {
-        .miniBody {
+        .webpageBodyContainer {
             margin-left: 0px;
             margin-right: 0px;;
         }

@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Projects</title>
+    <title>Notes</title>
     <link rel="stylesheet" href="./resources/css/style.css">
     <link rel="icon" href="../../images/list-icon.png" type="image/x-icon">
 </head>
@@ -31,184 +31,276 @@
          <button class="button button1" id="myButton1" onclick="updateDarkMode();updateButtonText()">☀️</button>
    </div>
   </header>
-  <!-- projects desciption section-->
-  <div class="miniBody">
+
+  <!-- notes page body section-->
+  <div class="webpageBodyContainer">
+
     <h1>Notes</h1>
       <p>This page contains some school notes from me and other people i know</p>
       <p>Click on the buttons below to see some of them: </p>
-      <h2>My notes</h2>
+
+      <!-- table of contents -->
+      <ul class="notesTableOfContents">
+        <li><a href="#myNotes">My notes:</a></li>
+          <li><a href="#biology">Biologi (C)</a></li>
+          <li><a href="#danish">Dansk (A)</a></li>
+          <li><a href="#english">Engelsk (B)</a></li>
+          <li><a href="#physics">Fysik (B og C)</a></li>
+          <li><a href="#geography">Geografi (C)</a></li>
+          <li><a href="#history">Historie (B)</a></li>
+          <li><a href="#chemistry">Kemi (C)</a></li>
+          <li><a href="#math">Matematik (A, B og C)</a></li>
+          <li><a href="#socialSciences">Samfundsfag (C)</a></li>
+          <br>
+          <li><a href="#othersNotes">Other:</a></li>
+          <li><a href="#othersNotes">Other peoples notes</a></li>
+          <li><a href="#allFiles">All files</a></li>
+      </ul>
+
+      <!-- Notes from me -->
+      <h2 id="myNotes">My notes</h2>
         <p>Below are some of my notes. Grouped by different subjects</p>
         <p>Some subjects have more files than others</p>
-        
-    <!-- project list section -->
-    <div class="projectsList">
-      <!-- 🧫 Biologi C forsøg -->
-      <div class="sqlUsageFunnels">
-        <a class="paperBox" href="https://jensraunstrup.dk/resources/nestedPages/notesPage/resources/schoolFiles/fraMig/Fors%C3%B8g/Biologi%20C%20fors%C3%B8g.pdf">
-          <h3 class="numberGuesserH31">🧫 Biologi C forsøg</h3>
+
+    <!-- my notes list section -->
+
+    <div class="subjectsList">
+
+      <!-- biologi c ting -->
+      <div class="subjectsList__subjectContainer" id="biology">
+        <h3 class="subjectsList__subjectContainer__fagOverskrift">Biologi C</h3>
+
+        <div class="subjectsList__subjectContainer__subjectButtonsContainer">
           <p>Kulstofkredsløb, makroindex, stivelse, spytamylase, blodtryk, PTC-smagning og naturlig selektion.</p>
-          <p>Klik her for at se forsøgene</p>
-        </a>
+          <!-- 🧬 Biologi C begrebsliste -->
+            <a class="subjectsList__subjectContainer__subjectButtonsContainer__subjectButton" href="https://jensraunstrup.dk/resources/nestedPages/notesPage/resources/schoolFiles/fraMig/Biologi%20C%20begrebsliste.pdf">
+              <h4 class="subjectsList__subjectContainer__subjectButtonsContainer__subjectButton__buttonText">🧬 Begrebsliste</h4>
+            </a>
+
+          <!-- 🧫 Biologi C forsøg -->
+            <a class="subjectsList__subjectContainer__subjectButtonsContainer__subjectButton" href="https://jensraunstrup.dk/resources/nestedPages/notesPage/resources/schoolFiles/fraMig/Fors%C3%B8g/Biologi%20C%20fors%C3%B8g.pdf">
+              <h4 class="subjectsList__subjectContainer__subjectButtonsContainer__subjectButton__buttonText">🧫 Forsøg</h4>
+            </a>
+
+        </div>
       </div>
-      <!-- 📖 Dansk A begrebsliste -->
-      <div class="sqlUsageFunnels">
-        <a class="paperBox" href="https://jensraunstrup.dk/resources/nestedPages/notesPage/resources/schoolFiles/fraMig/Begrebsliste_dansk_A_ud_fra_noter_KOMPLET.pdf">
-          <h3 class="numberGuesserH31">📖 Dansk A begrebsliste</h3>
+
+      <!-- dansk a ting -->
+      <div class="subjectsList__subjectContainer" id="danish">
+        <h3 class="subjectsList__subjectContainer__fagOverskrift">Dansk A</h3>
+
+        <div class="subjectsList__subjectContainer__subjectButtonsContainer">
           <p>Fiktion og non-fiktion, litteraturhistorie, retorik og analysebegreber.</p>
-          <p>Klik her for at se begrebslisten</p>
-        </a>
+          <!-- 📖 Dansk A begrebsliste -->
+            <a class="subjectsList__subjectContainer__subjectButtonsContainer__subjectButton" href="https://jensraunstrup.dk/resources/nestedPages/notesPage/resources/schoolFiles/fraMig/Begrebsliste_dansk_A_ud_fra_noter_KOMPLET.pdf">
+              <h4 class="subjectsList__subjectContainer__subjectButtonsContainer__subjectButton__buttonText">📖 Begrebsliste</h4>
+            </a>
+        </div>
       </div>
-      <!-- 📘 English glossary -->
-      <div class="sqlUsageFunnels">
-        <a class="paperBox" href="https://jensraunstrup.dk/resources/nestedPages/notesPage/resources/schoolFiles/fraMig/Engelsk%20B%20begrebsliste%20fra%20onenote%20noter.pdf">
-          <h3 class="numberGuesserH31">📘 English glossary</h3>
-          <p>Fiction and non-fiction. Literary devices, rhetorical pentagram and so on.</p>
-          <p>Click this button to go to the glossary</p>
-        </a>
+
+      <!-- engelsk b ting -->
+      <div class="subjectsList__subjectContainer" id="english">
+        <h3 class="subjectsList__subjectContainer__fagOverskrift">Engelsk B</h3>
+
+        <div class="subjectsList__subjectContainer__subjectButtonsContainer">
+          <!-- 📘 Engelsk B begrebsliste -->
+            <p>Fiction and non-fiction. Literary devices, rhetorical pentagram and so on.</p>
+            <a class="subjectsList__subjectContainer__subjectButtonsContainer__subjectButton" href="https://jensraunstrup.dk/resources/nestedPages/notesPage/resources/schoolFiles/fraMig/Engelsk%20B%20begrebsliste%20fra%20onenote%20noter.pdf">
+              <h4 class="subjectsList__subjectContainer__subjectButtonsContainer__subjectButton__buttonText">📘 Begrebsliste</h4>
+            </a>
+
+          <!-- ✍️ Engelsk B skriveguide -->
+            <p>All i wrote down about writing an english fiction or non fiction analysis. Relevant terms, Checklist before sending in and so on.</p>
+            <a class="subjectsList__subjectContainer__subjectButtonsContainer__subjectButton" href="https://jensraunstrup.dk/resources/nestedPages/notesPage/resources/schoolFiles/fraMig/Engelsk%20B%20Guide%20til%20eksamen%20og%20skrivning.pdf">
+              <h4 class="subjectsList__subjectContainer__subjectButtonsContainer__subjectButton__buttonText">✍️ Skriveguide</h4>
+            </a>
+        </div>
       </div>
-      <!-- ✍️ English writing guide -->
-      <div class="sqlUsageFunnels">
-        <a class="paperBox" href="https://jensraunstrup.dk/resources/nestedPages/notesPage/resources/schoolFiles/fraMig/Engelsk%20B%20Guide%20til%20eksamen%20og%20skrivning.pdf">
-          <h3 class="numberGuesserH31">✍️ English writing guide</h3>
-          <p>All i wrote down about writing an english fiction or non fiction analysis. Relevant terms, Checklist before sending in and so on.</p>
-          <p>Click this button to go to the guide</p>
-        </a>
+
+      <!-- fysik b og c ting -->
+      <div class="subjectsList__subjectContainer" id="physics">
+        <h3 class="subjectsList__subjectContainer__fagOverskrift">Fysik B og C</h3>
+
+        <div class="subjectsList__subjectContainer__subjectButtonsContainer">
+          <!-- ⚛️ Fysik B eksamensspørgsmål -->
+            <p>Mine svar på alle 18 spørgsmål: mekanik, fluidmekanik, varme, gas, bølger, ellære, atom- og kernefysik, astrofysik og kosmologi.</p>
+            <a class="subjectsList__subjectContainer__subjectButtonsContainer__subjectButton" href="https://jensraunstrup.dk/resources/nestedPages/notesPage/resources/schoolFiles/fraMig/Fysik%20B%20eksamenssp%C3%B8rgsm%C3%A5l.pdf">
+              <h4 class="subjectsList__subjectContainer__subjectButtonsContainer__subjectButton__buttonText">⚛️ Eksamensspørgsmål (B)</h4>
+            </a>
+
+          <!-- 🔬 Fysik B forsøg -->
+            <p>Journaler og rapporter fra forsøg 1-20. Lavet i grupper, navne er anonymiseret.</p>
+            <a class="subjectsList__subjectContainer__subjectButtonsContainer__subjectButton" href="https://jensraunstrup.dk/resources/nestedPages/notesPage/resources/schoolFiles/fraMig/Fors%C3%B8g/Fysik%20B%20fors%C3%B8g.pdf">
+              <h4 class="subjectsList__subjectContainer__subjectButtonsContainer__subjectButton__buttonText">🔬 Forsøg (B)</h4>
+            </a>
+
+          <!-- ⚛️ Fysik C eksamensspørgsmål -->
+            <p>Mine svar på alle 9 spørgsmål: energi, mekanik, bølger, lys, atomfysik og astronomi.</p>
+            <a class="subjectsList__subjectContainer__subjectButtonsContainer__subjectButton" href="https://jensraunstrup.dk/resources/nestedPages/notesPage/resources/schoolFiles/fraMig/Fysik%20C%20eksamenssp%C3%B8rgsm%C3%A5l.pdf">
+              <h4 class="subjectsList__subjectContainer__subjectButtonsContainer__subjectButton__buttonText">⚛️ Eksamensspørgsmål (C)</h4>
+            </a>
+
+          <!-- 🔬 Fysik C forsøg -->
+            <p>Rapporter (forsøg 2, 6 og 7) og journaler (forsøg 1, 3, 4, 5 og 8). Navne er anonymiseret.</p>
+            <a class="subjectsList__subjectContainer__subjectButtonsContainer__subjectButton" href="https://jensraunstrup.dk/resources/nestedPages/notesPage/resources/schoolFiles/fraMig/Fors%C3%B8g/Fysik%20C%20fors%C3%B8g.pdf">
+              <h4 class="subjectsList__subjectContainer__subjectButtonsContainer__subjectButton__buttonText">🔬 Forsøg (C)</h4>
+            </a>
+        </div>
       </div>
-      <!-- ⚛️ Fysik B eksamensspørgsmål -->
-      <div class="sqlUsageFunnels">
-        <a class="paperBox" href="https://jensraunstrup.dk/resources/nestedPages/notesPage/resources/schoolFiles/fraMig/Fysik%20B%20eksamenssp%C3%B8rgsm%C3%A5l.pdf">
-          <h3 class="numberGuesserH31">⚛️ Fysik B eksamensspørgsmål</h3>
-          <p>Mine svar på alle 18 spørgsmål: mekanik, fluidmekanik, varme, gas, bølger, ellære, atom- og kernefysik, astrofysik og kosmologi.</p>
-          <p>Klik her for at se eksamensspørgsmålene</p>
-        </a>
+
+      <!-- geografi c ting -->
+      <div class="subjectsList__subjectContainer" id="geography">
+        <h3 class="subjectsList__subjectContainer__fagOverskrift">Geografi C</h3>
+      
+        <div class="subjectsList__subjectContainer__subjectButtonsContainer">
+          <!-- 🌍 Geografi C eksamensspørgsmål -->
+            <p>Mine svar med figurer: vulkaner, jordskælv, klima, befolkning og energi.</p>
+            <a class="subjectsList__subjectContainer__subjectButtonsContainer__subjectButton" href="https://jensraunstrup.dk/resources/nestedPages/notesPage/resources/schoolFiles/fraMig/Geografi%20C%20eksamenssp%C3%B8rgsm%C3%A5l.pdf">
+              <h4 class="subjectsList__subjectContainer__subjectButtonsContainer__subjectButton__buttonText">🌍 Eksamensspørgsmål</h4>
+            </a>
+
+          <!-- 🌋 Geografi C forsøg -->
+            <p>Laboratoriekursus i gruppe: pladetektonik, bjergarter, nedbør, jordbund, stråling, havet og demografi.</p>
+            <a class="subjectsList__subjectContainer__subjectButtonsContainer__subjectButton" href="https://jensraunstrup.dk/resources/nestedPages/notesPage/resources/schoolFiles/fraMig/Fors%C3%B8g/Geografi%20C%20fors%C3%B8g.pdf">
+              <h4 class="subjectsList__subjectContainer__subjectButtonsContainer__subjectButton__buttonText">🌋 Forsøg</h4>
+            </a>
+        </div>
       </div>
-      <!-- 🔬 Fysik B forsøg -->
-      <div class="sqlUsageFunnels">
-        <a class="paperBox" href="https://jensraunstrup.dk/resources/nestedPages/notesPage/resources/schoolFiles/fraMig/Fors%C3%B8g/Fysik%20B%20fors%C3%B8g.pdf">
-          <h3 class="numberGuesserH31">🔬 Fysik B forsøg</h3>
-          <p>Journaler og rapporter fra forsøg 1-20. Lavet i grupper, navne er anonymiseret.</p>
-          <p>Klik her for at se forsøgene</p>
-        </a>
+
+      <!-- historie b ting -->
+      <div class="subjectsList__subjectContainer" id="history">
+        <h3 class="subjectsList__subjectContainer__fagOverskrift">Historie B</h3>
+
+        <div class="subjectsList__subjectContainer__subjectButtonsContainer">
+          <!-- ⚔️ Historie B opgave om korstogene -->
+            <p>Afsluttende historie opgave</p>
+            <a class="subjectsList__subjectContainer__subjectButtonsContainer__subjectButton" href="https://jensraunstrup.dk/resources/nestedPages/notesPage/resources/schoolFiles/fraMig/Historie%20B%20opgave%20om%20korstogene.pdf">
+              <h4 class="subjectsList__subjectContainer__subjectButtonsContainer__subjectButton__buttonText">⚔️ Afsluttende opgave</h4>
+            </a>
+
+          <!-- 📅 Historie B tidslinje -->
+            <p>Tidslinje med oversigt over vores 6 forløb inddelt i underkategorier</p>
+            <a class="subjectsList__subjectContainer__subjectButtonsContainer__subjectButton" href="https://jensraunstrup.dk/resources/nestedPages/notesPage/resources/schoolFiles/fraMig/Historie%20B%20tidslinje.pdf">
+              <h4 class="subjectsList__subjectContainer__subjectButtonsContainer__subjectButton__buttonText">📅 Tidslinje</h4>
+            </a>
+        </div>
       </div>
-      <!-- ⚛️ Fysik C eksamensspørgsmål -->
-      <div class="sqlUsageFunnels">
-        <a class="paperBox" href="https://jensraunstrup.dk/resources/nestedPages/notesPage/resources/schoolFiles/fraMig/Fysik%20C%20eksamenssp%C3%B8rgsm%C3%A5l.pdf">
-          <h3 class="numberGuesserH31">⚛️ Fysik C eksamensspørgsmål</h3>
-          <p>Mine svar på alle 9 spørgsmål: energi, mekanik, bølger, lys, atomfysik og astronomi.</p>
-          <p>Klik her for at se eksamensspørgsmålene</p>
-        </a>
-      </div>
-      <!-- 🔬 Fysik C forsøg -->
-      <div class="sqlUsageFunnels">
-        <a class="paperBox" href="https://jensraunstrup.dk/resources/nestedPages/notesPage/resources/schoolFiles/fraMig/Fors%C3%B8g/Fysik%20C%20fors%C3%B8g.pdf">
-          <h3 class="numberGuesserH31">🔬 Fysik C forsøg</h3>
-          <p>Rapporter (forsøg 2, 6 og 7) og journaler (forsøg 1, 3, 4, 5 og 8). Navne er anonymiseret.</p>
-          <p>Klik her for at se forsøgene</p>
-        </a>
-      </div>
-      <!-- 🌍 Geografi C eksamensspørgsmål -->
-      <div class="sqlUsageFunnels">
-        <a class="paperBox" href="https://jensraunstrup.dk/resources/nestedPages/notesPage/resources/schoolFiles/fraMig/Geografi%20C%20eksamenssp%C3%B8rgsm%C3%A5l.pdf">
-          <h3 class="numberGuesserH31">🌍 Geografi C eksamensspørgsmål</h3>
-          <p>Mine svar med figurer: vulkaner, jordskælv, klima, befolkning og energi.</p>
-          <p>Klik her for at se eksamensspørgsmålene</p>
-        </a>
-      </div>
-      <!-- 🌋 Geografi C forsøg -->
-      <div class="sqlUsageFunnels">
-        <a class="paperBox" href="https://jensraunstrup.dk/resources/nestedPages/notesPage/resources/schoolFiles/fraMig/Fors%C3%B8g/Geografi%20C%20fors%C3%B8g.pdf">
-          <h3 class="numberGuesserH31">🌋 Geografi C forsøg</h3>
-          <p>Laboratoriekursus i gruppe: pladetektonik, bjergarter, nedbør, jordbund, stråling, havet og demografi.</p>
-          <p>Klik her for at se forsøgene</p>
-        </a>
-      </div>
-      <!-- ⚗️ Kemi C eksamensspørgsmål -->
-      <div class="sqlUsageFunnels">
-        <a class="paperBox" href="https://jensraunstrup.dk/resources/nestedPages/notesPage/resources/schoolFiles/fraMig/Kemi%20C%20eksamenssp%C3%B8rgsm%C3%A5l.pdf">
-          <h3 class="numberGuesserH31">⚗️ Kemi C eksamensspørgsmål</h3>
+
+      <!-- kemi c ting -->
+      <div class="subjectsList__subjectContainer" id="chemistry">
+        <h3 class="subjectsList__subjectContainer__fagOverskrift">Kemi C</h3>
+
+        <div class="subjectsList__subjectContainer__subjectButtonsContainer">
+          <!-- ⚗️ Kemi C eksamensspørgsmål -->
           <p>Mine svar på de 14 spørgsmål: atomer, bindinger, mængdeberegninger, syre/base og redox.</p>
-          <p>Klik her for at se eksamensspørgsmålene</p>
-        </a>
+            <a class="subjectsList__subjectContainer__subjectButtonsContainer__subjectButton" href="https://jensraunstrup.dk/resources/nestedPages/notesPage/resources/schoolFiles/fraMig/Kemi%20C%20eksamenssp%C3%B8rgsm%C3%A5l.pdf">
+              <h4 class="subjectsList__subjectContainer__subjectButtonsContainer__subjectButton__buttonText">⚗️ Eksamensspørgsmål</h4>
+            </a>
+
+          <!-- 🧪 Kemi C forsøg -->
+            <p>Rapporter fra forsøg 1, 2, 5, 7 og 9 samt journaler. Navne er anonymiseret.</p>
+            <a class="subjectsList__subjectContainer__subjectButtonsContainer__subjectButton" href="https://jensraunstrup.dk/resources/nestedPages/notesPage/resources/schoolFiles/fraMig/Fors%C3%B8g/Kemi%20C%20fors%C3%B8g.pdf">
+              <h4 class="subjectsList__subjectContainer__subjectButtonsContainer__subjectButton__buttonText">🧪 Forsøg</h4>
+            </a>
+        </div>
       </div>
-      <!-- 🧪 Kemi C forsøg -->
-      <div class="sqlUsageFunnels">
-        <a class="paperBox" href="https://jensraunstrup.dk/resources/nestedPages/notesPage/resources/schoolFiles/fraMig/Fors%C3%B8g/Kemi%20C%20fors%C3%B8g.pdf">
-          <h3 class="numberGuesserH31">🧪 Kemi C forsøg</h3>
-          <p>Rapporter fra forsøg 1, 2, 5, 7 og 9 samt journaler. Navne er anonymiseret.</p>
-          <p>Klik her for at se forsøgene</p>
-        </a>
+
+      <!-- matematik a, b og c ting -->
+      <div class="subjectsList__subjectContainer" id="math">
+        <h3 class="subjectsList__subjectContainer__fagOverskrift">Matematik A, B og C</h3>
+
+        <div class="subjectsList__subjectContainer__subjectButtonsContainer">
+          <!-- 📐 Matematik A eksamensspørgsmål -->
+            <p>Mine svar til mundtlig eksamen i matematik A, med beviser. Lavet i TI-Nspire.</p>
+            <a class="subjectsList__subjectContainer__subjectButtonsContainer__subjectButton" href="https://jensraunstrup.dk/resources/nestedPages/notesPage/resources/schoolFiles/fraMig/Matematik%20A%20eksamenssp%C3%B8rgsm%C3%A5l.pdf">
+              <h4 class="subjectsList__subjectContainer__subjectButtonsContainer__subjectButton__buttonText">📐 Eksamensspørgsmål (A)</h4>
+            </a>
+
+          <!-- 📐 Matematik B eksamensspørgsmål -->
+            <p>Mine svar på alle 15 spørgsmål til mundtlig eksamen i matematik B. Lavet i TI-Nspire.</p>
+            <a class="subjectsList__subjectContainer__subjectButtonsContainer__subjectButton" href="https://jensraunstrup.dk/resources/nestedPages/notesPage/resources/schoolFiles/fraMig/Matematik%20B%20eksamenssp%C3%B8rgsm%C3%A5l.pdf">
+              <h4 class="subjectsList__subjectContainer__subjectButtonsContainer__subjectButton__buttonText">📐 Eksamensspørgsmål (B)</h4>
+            </a>
+
+          <!-- 📐 Matematik C eksamensspørgsmål -->
+            <p>Mine svar på alle spørgsmål til mundtlig eksamen i matematik C. Lavet i TI-Nspire.</p>
+            <a class="subjectsList__subjectContainer__subjectButtonsContainer__subjectButton" href="https://jensraunstrup.dk/resources/nestedPages/notesPage/resources/schoolFiles/fraMig/Matematik%20C%20eksamenssp%C3%B8rgsm%C3%A5l.pdf">
+              <h4 class="subjectsList__subjectContainer__subjectButtonsContainer__subjectButton__buttonText">📐 Eksamensspørgsmål (C)</h4>
+            </a>
+        </div>
       </div>
-      <!-- 📐 Matematik A eksamensspørgsmål -->
-      <div class="sqlUsageFunnels">
-        <a class="paperBox" href="https://jensraunstrup.dk/resources/nestedPages/notesPage/resources/schoolFiles/fraMig/Matematik%20A%20eksamenssp%C3%B8rgsm%C3%A5l.pdf">
-          <h3 class="numberGuesserH31">📐 Matematik A eksamensspørgsmål</h3>
-          <p>Mine svar til mundtlig eksamen i matematik A, med beviser. Lavet i TI-Nspire.</p>
-          <p>Klik her for at se eksamensspørgsmålene</p>
-        </a>
-      </div>
-      <!-- 📐 Matematik B eksamensspørgsmål -->
-      <div class="sqlUsageFunnels">
-        <a class="paperBox" href="https://jensraunstrup.dk/resources/nestedPages/notesPage/resources/schoolFiles/fraMig/Matematik%20B%20eksamenssp%C3%B8rgsm%C3%A5l.pdf">
-          <h3 class="numberGuesserH31">📐 Matematik B eksamensspørgsmål</h3>
-          <p>Mine svar på alle 15 spørgsmål til mundtlig eksamen i matematik B. Lavet i TI-Nspire.</p>
-          <p>Klik her for at se eksamensspørgsmålene</p>
-        </a>
-      </div>
-      <!-- 📐 Matematik C eksamensspørgsmål -->
-      <div class="sqlUsageFunnels">
-        <a class="paperBox" href="https://jensraunstrup.dk/resources/nestedPages/notesPage/resources/schoolFiles/fraMig/Matematik%20C%20eksamenssp%C3%B8rgsm%C3%A5l.pdf">
-          <h3 class="numberGuesserH31">📐 Matematik C eksamensspørgsmål</h3>
-          <p>Mine svar til mundtlig eksamen i matematik C. Lavet i TI-Nspire.</p>
-          <p>Klik her for at se eksamensspørgsmålene</p>
-        </a>
-      </div>
-      <!-- 🏛️ Samfundsfag C begrebsliste -->
-      <div class="sqlUsageFunnels">
-        <a class="paperBox" href="https://jensraunstrup.dk/resources/nestedPages/notesPage/resources/schoolFiles/fraMig/Samfundsfag%20C%20begrebsliste.pdf">
-          <h3 class="numberGuesserH31">🏛️ Samfundsfag C begrebsliste</h3>
+
+      <!-- samfundsfag c ting -->
+      <div class="subjectsList__subjectContainer" id="socialSciences">
+        <h3 class="subjectsList__subjectContainer__fagOverskrift">Samfundsfag C</h3>
+
+        <div class="subjectsList__subjectContainer__subjectButtonsContainer">
           <p>Begreber fra alle forløb i samfundsfag C.</p>
-          <p>Klik her for at se begrebslisten</p>
-        </a>
+          <!-- 🏛️ Samfundsfag C begrebsliste -->
+            <a class="subjectsList__subjectContainer__subjectButtonsContainer__subjectButton" href="https://jensraunstrup.dk/resources/nestedPages/notesPage/resources/schoolFiles/fraMig/Samfundsfag%20C%20begrebsliste.pdf">
+              <h4 class="subjectsList__subjectContainer__subjectButtonsContainer__subjectButton__buttonText">🏛️ Begrebsliste</h4>
+            </a>
+        </div>
       </div>
-      <!-- all glossaries (keep last) -->
-      <div class="sqlUsageFunnels">
-        <a class="paperBox" href="https://github.com/JensRaunstrup/JensRaunstrup.github.io/tree/main/resources/nestedPages/notesPage/resources/schoolFiles/">
-          <h3 class="numberGuesserH31">📚 List of terms for different subjects</h3>
-          <p>See glossaries for different subjects</p>
-          <p>This button links to all glossary lists i have uploaded so far</p>
-        </a>
-      </div>
+
     </div>
-    <div class="miniBody">
-      <h2>From others</h2>
+
+    <!-- Notes from other people -->
+    <h2 id="othersNotes">From others</h2>
       <p>School files from people i know</p>
       <p>Click on the buttons to go to their files: </p>
-      <div class="projectsList">
-        <!-- 🧬 Biologi C bilag -->
-        <div class="sqlUsageFunnels">
-          <a class="paperBox" href="https://jensraunstrup.dk/resources/nestedPages/notesPage/resources/schoolFiles/fraAndre/biologi bilag fra tavle.pdf">
-            <h3 class="numberGuesserH31">🧬 Biologi C bilag liste pdf</h3>
-            <p>Alle min klasses bilag fra undervisningen.</p>
-            <p>Klik her for at se bilagslisten</p>
-          </a>
-        </div>
-        <!-- 🧬 Philip Biologi C bilag -->
-        <div class="sqlUsageFunnels">
-          <a class="paperBox" href="https://jensraunstrup.dk/resources/nestedPages/notesPage/resources/schoolFiles/fraAndre/Biologi C philip noter.pdf">
-            <h3 class="numberGuesserH31">🧬 Philip Biologi C notes</h3>
-            <p>Various biology notes</p>
-            <p>Click this button to go to the guide</p>
-          </a>
+
+    <!-- other peoples notes list section -->
+
+    <div class="subjectsList">
+
+      <!-- andres biologi c ting -->
+      <div class="subjectsList__subjectContainer" id="othersBiology">
+        <h3 class="subjectsList__subjectContainer__fagOverskrift">Biologi C</h3>
+
+        <div class="subjectsList__subjectContainer__subjectButtonsContainer">
+          <p>Alle min klasses bilag fra undervisningen.</p>
+          <p>Various biology notes</p>
+          <!-- 🧬 Biologi C bilag liste -->
+            <a class="subjectsList__subjectContainer__subjectButtonsContainer__subjectButton" href="https://jensraunstrup.dk/resources/nestedPages/notesPage/resources/schoolFiles/fraAndre/biologi%20bilag%20fra%20tavle.pdf">
+              <h4 class="subjectsList__subjectContainer__subjectButtonsContainer__subjectButton__buttonText">🧬 Bilagsliste</h4>
+            </a>
+
+          <!-- 🧬 Philip Biologi C noter -->
+            <a class="subjectsList__subjectContainer__subjectButtonsContainer__subjectButton" href="https://jensraunstrup.dk/resources/nestedPages/notesPage/resources/schoolFiles/fraAndre/Biologi%20C%20philip%20noter.pdf">
+              <h4 class="subjectsList__subjectContainer__subjectButtonsContainer__subjectButton__buttonText">🧬 Philips noter</h4>
+            </a>
         </div>
       </div>
+
     </div>
+
+    <!-- all files section -->
+    <div class="subjectsList">
+
+      <!-- all files (keep last) -->
+      <div class="subjectsList__subjectContainer" id="allFiles">
+        <h3 class="subjectsList__subjectContainer__fagOverskrift">All files</h3>
+
+        <div class="subjectsList__subjectContainer__subjectButtonsContainer">
+          <p>See glossaries for different subjects</p>
+          <!-- 📚 All uploaded files (GitHub) -->
+            <a class="subjectsList__subjectContainer__subjectButtonsContainer__subjectButton" href="https://github.com/JensRaunstrup/JensRaunstrup.github.io/tree/main/resources/nestedPages/notesPage/resources/schoolFiles/">
+              📚 All uploaded files (GitHub)
+            </a>
+        </div>
+      </div>
+
+    </div>
+
     <!-- github repositories section -->
     <div class="githubRepos">
       <h2>My github repositories can also be viewed here: </h2>
       <p>Here the code behind my projects can be viewed. Its updated from time to time</p>
-      <a class="button" href="https://github.com/J-Raunstrup/J-Raunstrup.github.io" id="whiteButton1">Click to see my code!</a>
+      <a class="button" href="https://github.com/JensRaunstrup/JensRaunstrup.github.io" id="whiteButton1">Click to see my code!</a>
     </div>
   </div>
+
   <script type="text/javascript" src="./resources/javascript/script.js"></script>
 </body>
 </html>

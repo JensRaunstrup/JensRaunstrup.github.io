@@ -54,7 +54,7 @@ function toggleDarkMode2() {
   //general dark mode declaration
   var element = document.body;
   element.classList.toggle("dark-mode");
-  //dark mod eheader declaration
+  //dark mode header declaration
   var test1 = document.getElementById("changeMe1");
   test1.classList.toggle("dark-mode");
   var test2 = document.getElementById("changeMe2");
