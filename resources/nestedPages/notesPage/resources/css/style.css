@@ -161,8 +161,8 @@ changed to just be the value defined at the top or if its better practice to do 
     border-radius: 2rem;
     width: 90%;
     height: auto;
-    padding-top: 20px !important;
-    padding: 0.25rem;
+/*     padding-top: 20px !important; */
+    padding: 1rem 0.25rem 1rem 0.25rem;
     margin: 2rem 0rem;
     /*note: i think the two lines below are unnecessary*/
     /* 
@@ -191,12 +191,6 @@ and wrap overflowing buttons to the next line below.*/
 
 
 
-.subjectsList__subjectContainer__subjectButtonsContainer p {
-    margin-bottom: 0.5rem;
-    margin-top: 2rem;
-    line-height: 1.7rem;
-}
-
 
 
 /*clickable subjectbutton css. define their size. and make it so words go to a new line. also give it a background. */
@@ -204,19 +198,66 @@ and wrap overflowing buttons to the next line below.*/
     /*button image background */
     background-image: url("../images/lightBlackPaper.avif");
     /*change this to change size of buttons*/
-    width: 42%;
-    height: 64px;
+    display: flex;
+    flex-direction: column;
+
+    width: 90%;
+    height: 100%;
     padding: 0.25rem;
     /*
     margin: 0px 10px 0px 10px;
     margin: auto;
     */
-    margin: 0.5rem 1rem 1rem 1rem;
+ 
     word-wrap: anywhere;
     border: solid 2px gray;
     border-radius: 1.3rem;
-/*..............*/
+    /*..............*/
+    margin: 0.5rem 1rem 1rem 1rem;
+    padding: 1rem 0.5rem 1rem 0.5rem;
+
 }
+
+
+
+/*text in clicakble subjectbuttons css. define it to be centered and its size and padding.*/
+
+.subjectsList__subjectContainer__subjectButtonsContainer__subjectButton__buttonEmoji {
+    margin-right: 0.3em;
+}
+
+
+.subjectsList__subjectContainer__subjectButtonsContainer__subjectButton__buttonTitle {
+    display: inline-block;
+    position: relative;
+    align-items: center;
+    justify-content: center;
+    font-size: 1.2rem;
+    font-weight: 600;
+    padding: 0px 10px;
+    margin: 0.8rem 0rem 0.8rem 0rem;
+}
+
+
+
+
+
+
+.subjectsList__subjectContainer__subjectButtonsContainer__subjectButton__subjectButtonDescription {
+    margin: 0rem;
+    line-height: 1.7rem;
+    margin-bottom: 1rem;
+}
+
+/*
+.subjectsList__subjectContainer__subjectButtonsContainer p {
+    margin-bottom: 0.5rem;
+    margin-top: 2rem;
+    line-height: 1.7rem;
+}
+*/
+
+
 
 
 
@@ -235,15 +276,6 @@ and wrap overflowing buttons to the next line below.*/
 }
 
 
-
-/*text in clicakble subjectbuttons css. define it to be centered and its size and padding.*/
-.subjectsList__subjectContainer__subjectButtonsContainer__subjectButton__buttonText {
-    align-items: center;
-    justify-content: center;
-    font-size: 1.2rem;
-    font-weight: 600;
-    padding: 0px 10px;
-}
 
 /*define that any text in the buttons and their child elements shoudl ahve a white text color*/
 /*note: maybe this shoudl be changed in case of the darkmode change later on.*/
@@ -465,7 +497,7 @@ h3 {
     }
         */
         /*
-    .subjectsList__subjectContainer__subjectButtonsContainer__subjectButton__buttonText {
+    .subjectsList__subjectContainer__subjectButtonsContainer__subjectButton__buttonTitle {
         font-size: 1rem;
         font-weight: 400;
     }
@@ -480,7 +512,7 @@ h3 {
     .subjectsList__subjectContainer__subjectButtonsContainer a  {
         width: 90%;
     }
-    .subjectsList__subjectContainer__subjectButtonsContainer__subjectButton__buttonText {
+    .subjectsList__subjectContainer__subjectButtonsContainer__subjectButton__buttonTitle {
         font-size: 1rem;
     }
         /*
@@ -498,9 +530,7 @@ h3 {
     .subjectsList__subjectContainer__subjectButtonsContainer {
         margin-bottom: 1rem;
     }
-    .subjectsList__subjectContainer h3 {
-        margin-bottom: 0rem;
-    }
+
 }
 
 @media only screen and (min-width: 730px) {
