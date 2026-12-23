@@ -33,7 +33,7 @@
   </header>
 
   <!-- notes page body section-->
-  <div class="webpageBodyContainer">
+  <div class="webpageBodyContainer" id="startOfPage">
 
     <h1>Notes</h1>
       <p>This page contains some school notes from me and other people i know</p>
@@ -41,7 +41,10 @@
 
       <!-- table of contents -->
       <ul class="notesTableOfContents">
-        <li><a href="#myNotes">My notes:</a></li>
+        <p>Navigation</p>
+        <li><a href="#startOfPage" class="tableofcontents__header__category" id="tableofcontents__startOfPage">Start of page</a></li>
+        <br>
+        <li><a href="#myNotes" class="tableofcontents__header__category" id="tableofcontents__myNotes">My notes:</a></li>
           <li><a href="#biology">Biologi (C)</a></li>
           <li><a href="#danish">Dansk (A)</a></li>
           <li><a href="#english">Engelsk (B)</a></li>
@@ -52,7 +55,7 @@
           <li><a href="#math">Matematik (A, B og C)</a></li>
           <li><a href="#socialSciences">Samfundsfag (C)</a></li>
           <br>
-          <li><a href="#othersNotes">Other:</a></li>
+          <li><a href="#othersNotes" class="tableofcontents__header__category" id="tableofcontents__othersNotes">Other:</a></li>
           <li><a href="#othersNotes">Other peoples notes</a></li>
           <li><a href="#allFiles">All files</a></li>
       </ul>

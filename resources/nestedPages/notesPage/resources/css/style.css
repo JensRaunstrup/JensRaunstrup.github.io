@@ -111,6 +111,7 @@ changed to just be the value defined at the top or if its better practice to do 
     margin: 0; /* Remove margins to make list items centered*/
 }
 
+
 /*table of contents clickable text color css*/
 .notesTableOfContents a {
     color: gray;
@@ -123,10 +124,22 @@ changed to just be the value defined at the top or if its better practice to do 
 }
 
 /*add space so user on click in navigation menu. jumps a little above desired element. For more visual appeal.*/
+#startOfPage {
+    scroll-margin-top: 200px;
+}
+
 .subjectsList__subjectContainer {
     scroll-margin-top: 50px;
 }
 
+#myNotes, #othersNotes {
+    scroll-margin-top: 25px;
+}
+
+
+.notesTableOfContents p, .tableofcontents__header__category {
+    font-weight: bold;
+}
 
 
 
@@ -554,8 +567,15 @@ h3 {
     }
 }
 
-
-
+  @media only screen and (min-width: 1024px) {
+    .notesTableOfContents {
+        position: fixed;
+        top: 10%;
+        left: 2%;
+        /* width: 17%; */
+        line-height: 1.9rem;
+    }
+  }
 /* media queries for desktop */
   @media only screen and (min-width: 600px) {
     
@@ -595,6 +615,8 @@ h3 {
         font-size: 1.3rem;
 
     }
+    
+
 /* 
     ul.notesNavigation li {
         margin: 5px;
