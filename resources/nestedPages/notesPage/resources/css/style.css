@@ -672,3 +672,9 @@ h3 {
         font-size: 14px;
     }
 }
+/* short intro text above the buttons in each subject */
+.subjectsList__subjectContainer__subjectIntro {
+    width: 80%;
+    margin: 0rem 0rem 1rem 0rem;
+    line-height: 1.7rem;
+}
