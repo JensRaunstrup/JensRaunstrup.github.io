@@ -1,0 +1,433 @@
+/* fonts import section (samme skrift som resten af siden) */
+@import url('https://fonts.googleapis.com/css2?family=Rubik:wght@300;400;500;600;700&display=swap');
+
+/* farver: lys tilstand er standard */
+:root {
+    --bg-color: white;
+    --text-color: black;
+    --boks-color: #f2f2f2;
+    --kant-color: gainsboro;
+    --link-color: darkblue;
+    --navigation-color: #5f5f5f;
+}
+
+/* mørk tilstand (samme knap som resten af siden) */
+body.dark-mode {
+    --bg-color: black;
+    --text-color: white;
+    --boks-color: #1c1c1c;
+    --kant-color: #444444;
+    --link-color: lightblue;
+    --navigation-color: #b5b5b5;
+}
+
+/* general css section */
+body {
+    font-family: 'Rubik', sans-serif;
+    margin: 0px;
+    padding: 0px 10px 0px 10px;
+    background-color: var(--bg-color);
+    color: var(--text-color);
+    line-height: 1.5;
+}
+
+a {
+    color: var(--text-color);
+    text-decoration: none;
+}
+
+.link {
+    text-decoration: underline;
+    color: var(--link-color);
+}
+
+img {
+    max-width: 100%;
+    height: auto;
+}
+
+/* header section (kopieret fra de andre sider) */
+header {
+    display: flex;
+    justify-content: space-evenly;
+    flex-wrap: wrap;
+    margin-top: 10px;
+    align-items: center;
+}
+
+header a {
+    padding: 0px 20px 0px 20px;
+}
+
+.DMDiv {
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+}
+
+/* below taken from w3 schools */
+.button {
+    border: none;
+    padding: 10px 20px;
+    text-align: center;
+    text-decoration: none;
+    display: inline-block;
+    font-size: 16px;
+    transition-duration: 0.4s;
+    cursor: pointer;
+    border-radius: 15px;
+    -webkit-tap-highlight-color: transparent;
+    font-family: 'Rubik', sans-serif;
+    margin: 4px 30px;
+}
+
+.button1 {
+    background-color: white;
+    color: black;
+    border: 2px solid #555555;
+}
+
+.button1:hover {
+    background-color: #555555;
+    color: white;
+}
+/* w3 schools end */
+
+/* indhold */
+.indhold {
+    max-width: 46rem;
+    margin: 0 auto;
+    padding-bottom: 2rem;
+}
+
+section {
+    margin-top: 2.5rem;
+}
+
+h1 {
+    line-height: 1.2;
+}
+
+/* top med titel og knap */
+.top {
+    text-align: center;
+    margin-top: 1.5rem;
+}
+
+/* de to store download-knapper (lige store, side om side) */
+.hent-knapper {
+    display: flex;
+    gap: 1rem;
+    justify-content: center;
+    margin: 1rem 0;
+}
+
+.hent-knap, .mail-knap {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 0.6rem;
+    background-color: black;
+    color: white;
+    border: 0.2rem solid rgb(104, 104, 104);
+    border-radius: 0.5rem;
+    font-weight: 600;
+    transition-duration: 0.4s;
+    -webkit-tap-highlight-color: transparent;
+}
+
+.hent-knap {
+    flex: 1 1 0;
+    max-width: 18rem;
+    padding: 1.1rem 1rem;
+    font-size: 1.4rem;
+}
+
+.mail-knap {
+    padding: 0.8rem 1.6rem;
+    font-size: 1.2rem;
+}
+
+.hent-knap:hover, .mail-knap:hover {
+    background-color: white;
+    color: black;
+}
+
+body.dark-mode .hent-knap, body.dark-mode .mail-knap {
+    background-color: white;
+    color: black;
+}
+
+body.dark-mode .hent-knap:hover, body.dark-mode .mail-knap:hover {
+    background-color: black;
+    color: white;
+}
+
+.lille {
+    font-size: 0.95rem;
+    opacity: 0.8;
+}
+
+/* linjen der kun vises på mobil og tablet */
+.kun-mobil {
+    display: none;
+    font-weight: 600;
+    background-color: var(--boks-color);
+    border-radius: 0.5rem;
+    padding: 0.75rem 1rem;
+}
+
+@media only screen and (max-width: 700px), (hover: none) and (pointer: coarse) {
+    .kun-mobil {
+        display: block;
+    }
+}
+
+/* tabellen med bogstaverne i NORA */
+.nora-tabel {
+    border-collapse: collapse;
+    width: 100%;
+}
+
+.nora-tabel td {
+    border-bottom: 1px solid var(--kant-color);
+    padding: 0.6rem 0.5rem;
+    vertical-align: top;
+}
+
+.nora-tabel .bogstav {
+    font-size: 1.5rem;
+    line-height: 1.2;
+    width: 2rem;
+}
+
+.nora-tabel .ord {
+    white-space: nowrap;
+    font-weight: 500;
+}
+
+/* de 4 trin */
+.trin {
+    background-color: var(--boks-color);
+    border-radius: 1rem;
+    padding: 0.25rem 1.25rem 1rem 1.25rem;
+    margin-top: 1.25rem;
+}
+
+.trin img {
+    display: block;
+    margin: 1rem auto 0.5rem auto;
+    border-radius: 0.5rem;
+    border: 1px solid var(--kant-color);
+}
+
+.trin .billede-smalt {
+    max-width: min(100%, 26rem);
+}
+
+/* sådan ser det ud */
+figure {
+    margin: 1.5rem 0;
+}
+
+figure img {
+    display: block;
+    border-radius: 0.5rem;
+    border: 1px solid var(--kant-color);
+    cursor: zoom-in;
+}
+
+figcaption {
+    text-align: center;
+    margin-top: 0.5rem;
+    font-style: italic;
+}
+
+.trin a img {
+    cursor: zoom-in;
+}
+
+.billede-hint {
+    text-align: center;
+    margin-top: 0;
+}
+
+/* Windows og Mac i trin 2: hver sin tydelige boks */
+.system {
+    background-color: var(--bg-color);
+    border: 1px solid var(--kant-color);
+    border-radius: 0.75rem;
+    padding: 0.25rem 1rem 0.75rem 1rem;
+    margin-top: 1.25rem;
+}
+
+.system h4 {
+    font-size: 1.4rem;
+    margin: 0.75rem 0 0 0;
+}
+
+/* navigation: en boks på smalle skærme, fast i venstre side på brede (som på notes-siden) */
+.navigation {
+    max-width: 46rem;
+    box-sizing: border-box;
+    margin: 2rem auto 0 auto;
+    background-color: var(--boks-color);
+    border-radius: 1rem;
+    padding: 0.75rem 1.25rem;
+}
+
+.navigation p {
+    margin: 0 0 0.25rem 0;
+    font-weight: bold;
+    text-decoration: underline;
+    font-size: 1.1rem;
+}
+
+.navigation ul {
+    list-style-type: none;
+    margin: 0;
+    padding: 0;
+}
+
+.navigation li {
+    font-size: 1.05rem;
+}
+
+.navigation a {
+    display: block;
+    padding: 0.3rem 0;
+}
+
+.navigation p, .navigation a {
+    color: var(--navigation-color);
+}
+
+.navigation a:hover {
+    text-decoration: underline;
+}
+
+.navigation__overskrift {
+    font-weight: bold;
+}
+
+.navigation__under {
+    padding-left: 1rem;
+}
+
+.navigation__under--dyb {
+    padding-left: 2rem;
+}
+
+section, .trin, .system {
+    scroll-margin-top: 1rem;
+}
+
+@media only screen and (min-width: 1100px) {
+    .navigation {
+        position: fixed;
+        top: 10%;
+        left: 0;
+        width: 19%;
+        max-height: 85vh;
+        overflow-y: auto;
+        margin: 0;
+        padding: 0 0 0 1.5rem;
+        background-color: transparent;
+    }
+}
+
+/* gik du i stå: knap og adresse står i midten */
+.hjaelp {
+    text-align: center;
+}
+
+/* adressen markeres med ét klik, så den er nem at kopiere */
+.hjaelp .mailadresse {
+    user-select: all;
+    -webkit-user-select: all;
+}
+
+/* tankerne bag (foldet sammen) */
+.tankerne {
+    margin-top: 2.5rem;
+    background-color: var(--boks-color);
+    border-radius: 1rem;
+    padding: 1rem 1.25rem;
+}
+
+.tankerne summary {
+    cursor: pointer;
+    font-weight: 600;
+    font-size: 1.2rem;
+}
+
+/* bund */
+footer {
+    margin-top: 2.5rem;
+    border-top: 1px solid var(--kant-color);
+    text-align: center;
+}
+
+/* media queries (samme som de andre sider) */
+@media only screen and (max-width: 900px) {
+    header p {
+        font-size: 16px;
+    }
+}
+
+@media only screen and (max-width: 770px) {
+    header p {
+        font-size: 14px;
+    }
+}
+
+@media only screen and (min-width: 730px) {
+    body {
+        margin: 0px 20% 0px 20%;
+    }
+}
+
+@media only screen and (min-width: 595px) and (max-width: 730px) {
+    body {
+        margin: 0px 5% 0px 5%;
+    }
+}
+
+@media only screen and (max-width: 500px) {
+    header a {
+        padding: 0px;
+    }
+    .DMDiv button {
+        margin: 0px;
+    }
+    .hent-knapper {
+        flex-direction: column;
+        align-items: stretch;
+    }
+    .hent-knap {
+        max-width: none;
+        font-size: 1.3rem;
+    }
+    .nora-tabel .ord {
+        white-space: normal;
+    }
+}
+
+@media only screen and (min-width: 600px) {
+    h1 {
+        font-size: 2.5rem;
+    }
+    h2 {
+        font-size: 2rem;
+        margin-bottom: 0.5rem;
+    }
+    h3 {
+        font-size: 1.5rem;
+    }
+    p, li, td {
+        font-size: 1.2rem;
+    }
+    .lille {
+        font-size: 1rem;
+    }
+}
