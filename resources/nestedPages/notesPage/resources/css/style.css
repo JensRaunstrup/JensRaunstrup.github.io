@@ -678,3 +678,15 @@ h3 {
     margin: 0rem 0rem 1rem 0rem;
     line-height: 1.7rem;
 }
+
+/* small heading inside a subject box, splits the buttons by level */
+.subjectsList__subjectContainer__levelHeading {
+    font-size: 1.1rem;
+    margin: 1rem 0rem 0.75rem 0rem;
+}
+
+@media only screen and (min-width: 600px) {
+    .subjectsList__subjectContainer__levelHeading {
+        font-size: 1.3rem;
+    }
+}
