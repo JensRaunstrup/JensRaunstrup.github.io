@@ -193,3 +193,34 @@ input[type=number]::-webkit-inner-spin-button {
   color: #ec3636;
   font-weight: 700;
 }
+/* media query for phones */
+@media only screen and (max-width: 640px) {
+  .guessing-area {
+    flex-wrap: wrap;
+    gap: 20px;
+    margin-bottom: 30px;
+  }
+
+  .guess {
+    width: 100%;
+    max-width: 340px;
+    min-width: 0;
+  }
+
+  .computer-guess {
+    height: auto;
+  }
+
+  .instructions {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .instruction {
+    width: 90%;
+  }
+
+  #next-round {
+    margin-bottom: 30px;
+  }
+}

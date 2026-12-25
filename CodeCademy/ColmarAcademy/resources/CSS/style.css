@@ -610,3 +610,52 @@ footer {
 }
 
 /* media queries for footer section end */
+
+/* media query for tablets */
+
+@media only screen and (min-width:581px) and (max-width:1100px) {
+    .learnSomething img {
+        width: 50%;
+    }
+
+    .learnSomethingText {
+        flex: 1;
+        min-width: 0;
+        padding-left: 0px;
+        padding-right: 24px;
+        margin-bottom: 0px;
+    }
+
+    .learnSomethingText h1 {
+        font-size: 2rem;
+    }
+
+    .learnSomethingText h3 {
+        font-size: 1.2rem;
+    }
+
+    .learnSomething button {
+        padding: 8px 32px;
+    }
+}
+
+@media only screen and (min-width:581px) and (max-width:700px) {
+    header {
+        margin-left: 12px;
+        font-size: 1.1rem;
+    }
+
+    .headerText {
+        margin-right: 8px;
+    }
+
+    .headerText p {
+        margin-left: 4px;
+        font-size: 1rem;
+    }
+
+    .miniTextBox img, .miniThesisBox img {
+        margin: 8px;
+        padding: 0px;
+    }
+}

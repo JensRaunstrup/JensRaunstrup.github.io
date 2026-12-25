@@ -379,3 +379,113 @@ button:hover {
 
 
 
+/* media queries for tablets and phones */
+@media only screen and (max-width: 1160px) {
+    .eventsRow1, .eventsRow2 {
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+}
+
+@media only screen and (max-width: 1000px) {
+    header {
+        display: flex;
+        padding-left: 20px;
+        padding-right: 20px;
+    }
+
+    .teambuildingText {
+        left: 0px;
+        right: 0px;
+        padding: 0px 20px;
+        text-align: center;
+    }
+
+    .teambuildingText h1 {
+        font-size: 60px;
+    }
+
+    .andreEvents h5 {
+        width: 80%;
+    }
+}
+
+@media only screen and (max-width: 700px) {
+    header {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .headerLogo {
+        width: 45%;
+        height: auto;
+        margin-bottom: 0px;
+    }
+
+    .headerText {
+        flex-wrap: wrap;
+    }
+
+    .headerText p {
+        padding: 0px 10px;
+        margin: 10px 0px;
+    }
+
+    .teambuilding {
+        height: 70vh;
+    }
+
+    .teambuildingText h1 {
+        font-size: 42px;
+    }
+
+    .teambuildingText h4 {
+        font-size: 22px;
+    }
+
+    .teambuildingText h5 {
+        font-size: 16px;
+        width: 100%;
+    }
+
+    .andreEvents h2 {
+        font-size: 38px;
+    }
+
+    .kontaktOs {
+        flex-direction: column;
+    }
+
+    .kontaktInfo {
+        width: auto;
+        margin: 40px 20px 10px 20px;
+    }
+
+    .kontaktInfo p {
+        width: 100%;
+        overflow-wrap: anywhere;
+    }
+
+    .sendBesked {
+        width: auto;
+        align-self: stretch;
+        margin: 0px 20px 40px 20px;
+    }
+
+    .sendBesked input {
+        width: 100%;
+    }
+}
+
+@media only screen and (max-width: 420px) {
+    .konferrencer, .reception, .oktoberfest, .julefrokost, .middelalder, .action {
+        width: auto;
+        max-width: 100%;
+        box-sizing: border-box;
+    }
+
+    .andreEvents img {
+        max-width: 100%;
+        height: auto;
+    }
+}

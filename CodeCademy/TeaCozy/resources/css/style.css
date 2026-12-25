@@ -121,3 +121,81 @@ footer {
     display: flex;
     margin-left: 20px;
 }
+
+/* media queries for tablets and phones */
+@media only screen and (max-width: 1220px) {
+    .ourMission, .our-mission-list, .teaOTM, .location-section {
+        width: 100%;
+    }
+
+    .ourMission, .location-section {
+        background-size: cover;
+        background-position: center;
+    }
+}
+
+@media only screen and (max-width: 1040px) {
+    .location-section {
+        height: auto;
+        padding-bottom: 40px;
+    }
+
+    .location-list {
+        flex-wrap: wrap;
+        gap: 20px;
+    }
+}
+
+@media only screen and (max-width: 600px) {
+    body {
+        font-size: 18px;
+    }
+
+    header {
+        flex-direction: column;
+        padding-top: 10px;
+    }
+
+    .header-img {
+        margin-left: 0px;
+    }
+
+    .header-text {
+        margin-right: 0px;
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+
+    .header-text p {
+        margin: 12px;
+    }
+
+    .ourMission {
+        height: 400px;
+    }
+
+    .our-mission-list h4 {
+        padding: 0px 15px;
+    }
+
+    .tea-img {
+        max-width: 100%;
+    }
+
+    .location-boxes {
+        height: auto;
+        max-width: 90%;
+        margin: 0px;
+        padding-bottom: 15px;
+    }
+
+    .theTeaCozy {
+        height: auto;
+        padding: 20px 0px;
+    }
+
+    footer {
+        justify-content: center;
+        margin-left: 0px;
+    }
+}
