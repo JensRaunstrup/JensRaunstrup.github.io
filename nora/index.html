@@ -31,11 +31,20 @@
             <p>NORA hjælper dig med at skrive noter, holde orden i dem og huske det, du lærer.</p>
 
             <p><strong>NORA kan ikke hentes frit lige nu.</strong> <a class="link" href="#hjaelp">Skriv til mig</a>, og fortæl, hvor du kender NORA fra.</p>
-            <p class="lille">Du skal også bruge det gratis program Obsidian. Se de 4 trin længere nede. Jeg har kun afprøvet NORA på Mac indtil videre, så skriv gerne, hvis noget driller på Windows.</p>
-            <picture>
-                <source srcset="./resources/images/computer-startside.avif" type="image/avif">
-                <img src="./resources/images/computer-startside.png" alt="NORAs startside vist på en bærbar computer" width="1228" height="725">
-            </picture>
+            <!-- HENT-KNAPPER: når NORA igen kan hentes, fjernes linjen ovenfor, og de to knapper sættes ind her:
+            <div class="hent-knapper">
+                <a class="hent-knap" href="ADRESSE-WINDOWS"><i class="fa-brands fa-windows" aria-hidden="true"></i> Windows</a>
+                <a class="hent-knap" href="ADRESSE-MAC"><i class="fa-brands fa-apple" aria-hidden="true"></i> Mac</a>
+            </div> -->
+            <p class="lille">Se de 4 trin længere nede. Jeg har mest afprøvet NORA på Mac indtil videre, så skriv gerne, hvis noget driller på Windows.</p>
+            <div class="lys"><picture>
+                <source srcset="./resources/images/app-computer-lys.avif" type="image/avif">
+                <img src="./resources/images/app-computer-lys.png" alt="NORAs startside vist på en bærbar computer" width="1228" height="725">
+            </picture></div>
+            <div class="moerk"><picture>
+                <source srcset="./resources/images/app-computer-moerk.avif" type="image/avif">
+                <img src="./resources/images/app-computer-moerk.png" alt="NORAs startside vist på en bærbar computer" width="1228" height="725">
+            </picture></div>
         </section>
 
         <!-- navigation (samme idé som på notes-siden). Fast i venstre side på brede skærme, en boks på smalle -->
@@ -46,12 +55,12 @@
                 <li><a href="#ser-ud" class="navigation__overskrift">Sådan ser det ud</a></li>
                 <li><a href="#hvad-er-det" class="navigation__overskrift">Hvad er det?</a></li>
                 <li><a href="#kom-i-gang" class="navigation__overskrift">Kom i gang</a></li>
-                <li class="navigation__under"><a href="#trin-1">1. Hent Obsidian</a></li>
-                <li class="navigation__under"><a href="#trin-2">2. Få NORA</a></li>
+                <li class="navigation__under"><a href="#trin-1">1. Få NORA</a></li>
+                <li class="navigation__under"><a href="#trin-2">2. Find og pak ud</a></li>
                 <li class="navigation__under navigation__under--dyb"><a href="#windows">Windows</a></li>
                 <li class="navigation__under navigation__under--dyb"><a href="#mac">Mac</a></li>
-                <li class="navigation__under"><a href="#trin-3">3. Åbn mappen</a></li>
-                <li class="navigation__under"><a href="#trin-4">4. Sig ja</a></li>
+                <li class="navigation__under"><a href="#trin-3">3. Åbn NORA</a></li>
+                <li class="navigation__under"><a href="#trin-4">4. Skriv din kode</a></li>
                 <li><a href="#ai" class="navigation__overskrift">AI</a></li>
                 <li><a href="#hjaelp" class="navigation__overskrift">Få hjælp</a></li>
             </ul>
@@ -61,28 +70,46 @@
         <section id="ser-ud">
             <h2>Sådan ser det ud</h2>
             <figure>
-                <a href="./resources/images/vis-1-startside.png" target="_blank" rel="noopener">
+                <a class="lys" href="./resources/images/app-startside-lys.png" target="_blank" rel="noopener">
                     <picture>
-                        <source srcset="./resources/images/vis-1-startside.avif" type="image/avif">
-                        <img src="./resources/images/vis-1-startside.png" alt="NORAs startside med fag og projekter" width="1456" height="818" loading="lazy">
+                        <source srcset="./resources/images/app-startside-lys.avif" type="image/avif">
+                        <img src="./resources/images/app-startside-lys.png" alt="NORAs startside med fag og projekter" width="1440" height="880" loading="lazy">
+                    </picture>
+                </a>
+                <a class="moerk" href="./resources/images/app-startside-moerk.png" target="_blank" rel="noopener">
+                    <picture>
+                        <source srcset="./resources/images/app-startside-moerk.avif" type="image/avif">
+                        <img src="./resources/images/app-startside-moerk.png" alt="NORAs startside med fag og projekter" width="1440" height="880" loading="lazy">
                     </picture>
                 </a>
                 <figcaption>Alle dine fag og projekter ligger samlet på én startside.</figcaption>
             </figure>
             <figure>
-                <a href="./resources/images/vis-2-note.png" target="_blank" rel="noopener">
+                <a class="lys" href="./resources/images/app-note-lys.png" target="_blank" rel="noopener">
                     <picture>
-                        <source srcset="./resources/images/vis-2-note.avif" type="image/avif">
-                        <img src="./resources/images/vis-2-note.png" alt="En note i NORA med overblik og links til begreber" width="1204" height="850" loading="lazy">
+                        <source srcset="./resources/images/app-note-lys.avif" type="image/avif">
+                        <img src="./resources/images/app-note-lys.png" alt="En note i NORA med overblik og begreber" width="1440" height="880" loading="lazy">
+                    </picture>
+                </a>
+                <a class="moerk" href="./resources/images/app-note-moerk.png" target="_blank" rel="noopener">
+                    <picture>
+                        <source srcset="./resources/images/app-note-moerk.avif" type="image/avif">
+                        <img src="./resources/images/app-note-moerk.png" alt="En note i NORA med overblik og begreber" width="1440" height="880" loading="lazy">
                     </picture>
                 </a>
                 <figcaption>Hver note giver overblik og linker til de begreber, der hører til.</figcaption>
             </figure>
             <figure>
-                <a href="./resources/images/vis-3-flashcard.png" target="_blank" rel="noopener">
+                <a class="lys" href="./resources/images/app-flashcard-lys.png" target="_blank" rel="noopener">
                     <picture>
-                        <source srcset="./resources/images/vis-3-flashcard.avif" type="image/avif">
-                        <img src="./resources/images/vis-3-flashcard.png" alt="Et flashcard i NORA med spørgsmål, svar og knapperne Igen, Svær, OK og Let" width="1406" height="314" loading="lazy">
+                        <source srcset="./resources/images/app-flashcard-lys.avif" type="image/avif">
+                        <img src="./resources/images/app-flashcard-lys.png" alt="Et flashcard i NORA med spørgsmål, svar og knapperne Igen, Svær, OK og Let" width="1440" height="708" loading="lazy">
+                    </picture>
+                </a>
+                <a class="moerk" href="./resources/images/app-flashcard-moerk.png" target="_blank" rel="noopener">
+                    <picture>
+                        <source srcset="./resources/images/app-flashcard-moerk.avif" type="image/avif">
+                        <img src="./resources/images/app-flashcard-moerk.png" alt="Et flashcard i NORA med spørgsmål, svar og knapperne Igen, Svær, OK og Let" width="1440" height="708" loading="lazy">
                     </picture>
                 </a>
                 <figcaption>Øv dig med flashcards. Det, du synes er svært, kommer hurtigt igen.</figcaption>
@@ -93,8 +120,8 @@
         <section id="hvad-er-det">
             <h2>Hvad er det? Kort sagt</h2>
             <ul>
-                <li><strong>Obsidian</strong> er et gratis program til at skrive noter i. Det er ikke lavet af mig. Dine noter ligger på din egen computer og ikke i skyen.</li>
-                <li><strong>NORA</strong> er det, jeg har lavet. Det er en færdig mappe, som du åbner i Obsidian. Alt er sat op på forhånd.</li>
+                <li><strong>NORA</strong> er et program til Mac og Windows, som jeg har lavet. Alt er sat op på forhånd.</li>
+                <li>Dine noter ligger på din egen computer og ikke i skyen.</li>
             </ul>
         </section>
 
@@ -116,99 +143,112 @@
             <h2>Kom i gang på 4 trin</h2>
 
             <div class="trin" id="trin-1">
-                <h3>1. Hent Obsidian</h3>
-                <p>Gå til <a class="link" href="https://obsidian.md" target="_blank" rel="noopener">https://obsidian.md</a>, hent programmet, og installér det. Åbn det, og stop, når du ser dette vindue.</p>
-                <p>Har du allerede Obsidian? Klik på navnet nederst til venstre og derefter på "Manage vaults". Så får du det samme vindue.</p>
+                <h3>1. Få NORA</h3>
+                <p><strong>NORA kan ikke hentes frit lige nu.</strong> <a class="link" href="#hjaelp">Skriv til mig</a>, og fortæl, hvor du kender NORA fra. Så får du en fil og en kode.</p>
+                <p>Mac: Du skal have en Mac med Apple-chip og macOS 13 eller nyere. Klik på æblet øverst til venstre og på "Om denne Mac". Der skal stå M1, M2 eller et højere tal.</p>
                 <picture>
-                    <source srcset="./resources/images/trin-1-obsidian.avif" type="image/avif">
-                    <img src="./resources/images/trin-1-obsidian.png" alt="Obsidians startvindue" class="billede-smalt" width="1028" height="1060" loading="lazy">
-                </picture>
+                        <source srcset="./resources/images/app-trin-1-mac-chip.avif" type="image/avif">
+                        <img src="./resources/images/app-trin-1-mac-chip.png" alt="Vinduet Om denne Mac med rød ramme om Chip: Apple M1" width="1440" height="900" loading="lazy">
+                    </picture>
+                <p>Følg nu billederne til din egen computer: <a class="link" href="#windows">Windows</a> eller <a class="link" href="#mac">Mac</a>.</p>
             </div>
 
             <div class="trin" id="trin-2">
-                <h3>2. Få NORA</h3>
-                <p><strong>NORA kan ikke hentes frit lige nu.</strong> <a class="link" href="#hjaelp">Skriv til mig</a>, og fortæl, hvor du kender NORA fra.</p>
-                <p>Følg nu billederne til din egen computer: <a class="link" href="#windows">Windows</a> eller <a class="link" href="#mac">Mac</a>.</p>
+                <h3>2. Find filen, og pak den ud</h3>
 
                 <!-- Windows -->
                 <div class="system" id="windows">
                     <h4><i class="fa-brands fa-windows" aria-hidden="true"></i> Windows</h4>
-                    <p><strong>A. Find filen.</strong> Åbn Stifinder (den gule mappe nederst på skærmen), og klik på "Overførsler". Her ligger filen NORA.zip. Står der kun "NORA", så kig efter mappen med lynlås.</p>
+                    <p><strong>A. Find filen.</strong> Åbn Stifinder (den gule mappe nederst på skærmen), og klik på "Overførsler". Her ligger filen NORA-windows-x64.zip. Står der ikke ".zip", så kig efter mappen med lynlås.</p>
                     <picture>
-                        <source srcset="./resources/images/trin-2-windows-1-hentet.avif" type="image/avif">
-                        <img src="./resources/images/trin-2-windows-1-hentet.png" alt="Stifinder på Windows viser mappen Overførsler med filen NORA.zip" width="1440" height="900" loading="lazy">
+                        <source srcset="./resources/images/app-trin-2-windows-1-hentet.avif" type="image/avif">
+                        <img src="./resources/images/app-trin-2-windows-1-hentet.png" alt="Stifinder på Windows viser mappen Overførsler med filen NORA-windows-x64.zip" width="1440" height="900" loading="lazy">
                     </picture>
-                    <p><strong>B. Pak filen ud.</strong> Højreklik på NORA.zip, vælg "Udpak alle" (på engelsk "Extract All"), og klik på "Udpak". Nu ligger der også en almindelig mappe, som hedder NORA.</p>
+                    <p><strong>B. Pak filen ud.</strong> Højreklik på filen, vælg "Udpak alle" (på engelsk "Extract All"), og klik på "Udpak". Nu ligger der også en almindelig mappe med samme navn. Åbn den. Indeni ligger mappen NORA.</p>
                     <picture>
-                        <source srcset="./resources/images/trin-2-windows-2-pakket-ud.avif" type="image/avif">
-                        <img src="./resources/images/trin-2-windows-2-pakket-ud.png" alt="Den udpakkede mappe NORA ligger ved siden af NORA.zip i Overførsler" width="1440" height="900" loading="lazy">
+                        <source srcset="./resources/images/app-trin-2-windows-2-pakket-ud.avif" type="image/avif">
+                        <img src="./resources/images/app-trin-2-windows-2-pakket-ud.png" alt="Den udpakkede mappe ligger ved siden af zip-filen, og indeni ligger mappen NORA" width="1440" height="900" loading="lazy">
                     </picture>
                     <p><strong>C. Flyt mappen NORA.</strong> Læg den i din computers "dokumenter" mappe. (Eller en anden mappe hvis du foretrækker det.) Tryk Ctrl + N for at åbne et vindue mere, og klik på "Dokumenter" i det. Hold musen nede på mappen NORA, træk den over i det andet vindue, og giv slip.</p>
                     <picture>
-                        <source srcset="./resources/images/trin-2-windows-3-flyt.avif" type="image/avif">
-                        <img src="./resources/images/trin-2-windows-3-flyt.png" alt="To vinduer ved siden af hinanden: musen trækker mappen NORA fra Overførsler til Dokumenter" width="1440" height="900" loading="lazy">
+                        <source srcset="./resources/images/app-trin-2-windows-3-flyt.avif" type="image/avif">
+                        <img src="./resources/images/app-trin-2-windows-3-flyt.png" alt="To vinduer ved siden af hinanden: musen trækker mappen NORA over i Dokumenter" width="1440" height="900" loading="lazy">
                     </picture>
                 </div>
 
                 <!-- Mac -->
                 <div class="system" id="mac">
                     <h4><i class="fa-brands fa-apple" aria-hidden="true"></i> Mac</h4>
-                    <p><strong>A. Find filen.</strong> Åbn Finder (det blå ansigt nederst på skærmen), og klik på "Overførsler". Her ligger filen NORA.zip. Ligger der i stedet en mappe, som hedder NORA, er filen allerede pakket ud. Så spring til C.</p>
+                    <p><strong>A. Find filen.</strong> Åbn Finder (det blå ansigt nederst på skærmen), og klik på "Overførsler". Her ligger filen NORA-mac-arm64.zip. Ligger der i stedet en mappe med samme navn, er filen allerede pakket ud. Så åbn mappen, og spring til trin 3.</p>
                     <picture>
-                        <source srcset="./resources/images/trin-2-mac-1-hentet.avif" type="image/avif">
-                        <img src="./resources/images/trin-2-mac-1-hentet.png" alt="Finder på Mac viser mappen Overførsler med filen NORA.zip" width="1440" height="900" loading="lazy">
+                        <source srcset="./resources/images/app-trin-2-mac-1-hentet.avif" type="image/avif">
+                        <img src="./resources/images/app-trin-2-mac-1-hentet.png" alt="Finder på Mac viser mappen Overførsler med filen NORA-mac-arm64.zip" width="1440" height="900" loading="lazy">
                     </picture>
-                    <p><strong>B. Pak filen ud.</strong> Dobbeltklik på NORA.zip. Nu ligger der også en almindelig mappe, som hedder NORA.</p>
+                    <p><strong>B. Pak filen ud.</strong> Dobbeltklik på filen. Nu ligger der også en almindelig mappe med samme navn. Åbn den. Indeni ligger NORA med det lilla ikon.</p>
                     <picture>
-                        <source srcset="./resources/images/trin-2-mac-2-pakket-ud.avif" type="image/avif">
-                        <img src="./resources/images/trin-2-mac-2-pakket-ud.png" alt="Den udpakkede mappe NORA ligger ved siden af NORA.zip i Overførsler" width="1440" height="900" loading="lazy">
+                        <source srcset="./resources/images/app-trin-2-mac-2-pakket-ud.avif" type="image/avif">
+                        <img src="./resources/images/app-trin-2-mac-2-pakket-ud.png" alt="Den udpakkede mappe ligger ved siden af zip-filen, og indeni ligger NORA med det lilla ikon" width="1440" height="900" loading="lazy">
                     </picture>
-                    <p><strong>C. Flyt mappen NORA.</strong> Læg den i din computers "dokumenter" mappe. (Eller en anden mappe hvis du foretrækker det.) Tryk Cmd + N for at åbne et vindue mere, og klik på "Dokumenter" i det. Hold musen nede på mappen NORA, træk den over i det andet vindue, og giv slip.</p>
-                    <picture>
-                        <source srcset="./resources/images/trin-2-mac-3-flyt.avif" type="image/avif">
-                        <img src="./resources/images/trin-2-mac-3-flyt.png" alt="To vinduer ved siden af hinanden: musen trækker mappen NORA fra Overførsler til Dokumenter" width="1440" height="900" loading="lazy">
-                    </picture>
+                    <p>Ligger dine hentede filer i OneDrive, iCloud eller Google Drev? Så træk zip-filen over i mappen "Film" (på engelsk "Movies"), før du pakker den ud. Ellers kan NORA gå i stykker.</p>
                 </div>
             </div>
 
             <div class="trin" id="trin-3">
-                <h3>3. Åbn mappen i Obsidian</h3>
-                <p>Gå tilbage til Obsidian. Klik på knappen <strong>Open</strong> ud for "Open folder as vault" (den med rød ramme på billedet). "Vault" er bare Obsidians ord for den mappe, dine noter ligger i.</p>
-                <picture>
-                    <source srcset="./resources/images/trin-3-open-folder.avif" type="image/avif">
-                    <img src="./resources/images/trin-3-open-folder.png" alt="Obsidians startvindue med rød ramme om knappen Open" class="billede-smalt" width="1028" height="1060" loading="lazy">
-                </picture>
-                <p>Nu skal du vise Obsidian, hvor mappen NORA ligger. Spørger din computer, om Obsidian må få adgang til mappen, så sig ja.</p>
-                <p><strong>Mac:</strong> Klik på "Dokumenter", klik én gang på mappen NORA, og klik på knappen nederst til højre ("Åbn" eller "Open").</p>
-                <p><strong>Windows:</strong> Klik på "Dokumenter", og dobbeltklik på mappen NORA. Windows lægger ofte en mappe NORA inde i en anden mappe NORA. Ser du kun en mappe NORA mere, så dobbeltklik også på den. Når du kan se mappen "00 System", er du det rigtige sted. Klik på "Vælg mappe" ("Select Folder").</p>
-                <picture>
-                    <source srcset="./resources/images/trin-3-windows-inderst.avif" type="image/avif">
-                    <img src="./resources/images/trin-3-windows-inderst.png" alt="Windows: dobbeltklik på NORA, til du kan se mappen 00 System, og klik så på Vælg mappe" width="1440" height="900" loading="lazy">
-                </picture>
+                <h3>3. Åbn NORA, og giv lov</h3>
+                <p>Din computer advarer dig, første gang du åbner NORA. Det gør den, fordi NORA ikke er godkendt hos Apple og Microsoft. Giv kun lov, når du har fået filen direkte fra mig eller din lærer.</p>
+                <div class="system">
+                    <h4><i class="fa-brands fa-windows" aria-hidden="true"></i> Windows</h4>
+                    <p><strong>A. Åbn NORA.</strong> Åbn mappen NORA i Dokumenter, og dobbeltklik på NORA med det lilla ikon.</p>
+                    <picture>
+                        <source srcset="./resources/images/app-trin-3-windows-1-aabn.avif" type="image/avif">
+                        <img src="./resources/images/app-trin-3-windows-1-aabn.png" alt="Mappen NORA i Dokumenter, hvor musen peger på programmet NORA med det lilla ikon" width="1440" height="900" loading="lazy">
+                    </picture>
+                    <p><strong>B. Giv lov.</strong> Klik på "Flere oplysninger" (på engelsk "More info") og derefter på "Kør alligevel" ("Run anyway"). Er der ingen "Kør alligevel"? Så lad din pc være, som den er, og <a class="link" href="#hjaelp">skriv til mig</a>.</p>
+                    <picture>
+                        <source srcset="./resources/images/app-trin-3-windows-2-koer-alligevel.avif" type="image/avif">
+                        <img src="./resources/images/app-trin-3-windows-2-koer-alligevel.png" alt="Vinduet Windows beskyttede din pc med rød ramme om Flere oplysninger og derefter Kør alligevel" width="1440" height="900" loading="lazy">
+                    </picture>
+                </div>
+                <div class="system">
+                    <h4><i class="fa-brands fa-apple" aria-hidden="true"></i> Mac</h4>
+                    <p><strong>A. Åbn NORA.</strong> Dobbeltklik på NORA. Din Mac siger, at den ikke kan tjekke NORA. Klik på "Færdig" (på engelsk "Done"). Klik ikke på "Flyt til papirkurv".</p>
+                    <picture>
+                        <source srcset="./resources/images/app-trin-3-mac-1-advarsel.avif" type="image/avif">
+                        <img src="./resources/images/app-trin-3-mac-1-advarsel.png" alt="Advarslen om NORA på Mac med rød ramme om knappen Færdig" width="1440" height="900" loading="lazy">
+                    </picture>
+                    <p><strong>B. Giv lov.</strong> Åbn Systemindstillinger, og klik på "Anonymitet &amp; sikkerhed" (på engelsk "Privacy &amp; Security"). Rul helt ned, klik på "Åbn alligevel" ("Open Anyway"), og skriv din adgangskode til Mac'en.</p>
+                    <picture>
+                        <source srcset="./resources/images/app-trin-3-mac-2-aabn-alligevel.avif" type="image/avif">
+                        <img src="./resources/images/app-trin-3-mac-2-aabn-alligevel.png" alt="Systemindstillinger på Mac med rød ramme om knappen Åbn alligevel" width="1440" height="900" loading="lazy">
+                    </picture>
+                </div>
             </div>
 
             <div class="trin" id="trin-4">
-                <h3>4. Sig ja til tilføjelserne</h3>
-                <p>Obsidian spørger nu, om du stoler på den, der har lavet mappen. Det gør den, fordi NORA bruger små tilføjelser (plugins). Klik på <strong>Trust author and enable plugins</strong>. Det er knappen til højre med rød ramme.</p>
+                <h3>4. Skriv din kode</h3>
+                <p>Vær på internettet, sæt hele koden ind, og klik på <strong>Brug koden</strong>. Koden bliver bundet til computeren, og bagefter virker NORA også uden internet. Del ikke koden med andre.</p>
                 <picture>
-                    <source srcset="./resources/images/trin-4-trust-author.avif" type="image/avif">
-                    <img src="./resources/images/trin-4-trust-author.png" alt="Vinduet Do you trust the author of this vault? med rød ramme om knappen Trust author and enable plugins" width="1267" height="691" loading="lazy">
-                </picture>
-                <p>Luk vinduet "Settings", hvis det åbner. Kan du se et lille hus og et tandhjul øverst (rød ramme), så virker det. Klik på huset for at komme til Startside. Feltet "Claudian" i højre side er til AI. Det kan du bare lade være.</p>
-                <a href="./resources/images/trin-4-det-virker.png" target="_blank" rel="noopener">
-                    <picture>
-                        <source srcset="./resources/images/trin-4-det-virker.avif" type="image/avif">
-                        <img src="./resources/images/trin-4-det-virker.png" alt="NORA åbnet i Obsidian med rød ramme om huset og tandhjulet og Claudian i højre side" width="1456" height="818" loading="lazy">
+                        <source srcset="./resources/images/app-trin-4-kode.avif" type="image/avif">
+                        <img src="./resources/images/app-trin-4-kode.png" alt="Siden Kode til NORA med feltet til koden og knappen Brug koden" class="billede-smalt" width="590" height="555" loading="lazy">
                     </picture>
-                </a>
-                <p class="lille billede-hint">Klik på billedet for at se det i stor størrelse.</p>
+                <p>Kan du se Startside, så virker det. <strong>Windows:</strong> Klik på "Lav genveje" (rød ramme), så NORA ligger i Start og på skrivebordet.</p>
+                <picture>
+                        <source srcset="./resources/images/app-trin-4-windows-det-virker.avif" type="image/avif">
+                        <img src="./resources/images/app-trin-4-windows-det-virker.png" alt="NORAs startside på Windows med rød ramme om knappen Lav genveje" width="1040" height="660" loading="lazy">
+                    </picture>
+                <p><strong>Mac:</strong> Klik på "Flyt NORA" (rød ramme), så NORA ligger i Programmer. NORA lukker og åbner igen af sig selv.</p>
+                <picture>
+                        <source srcset="./resources/images/app-trin-4-mac-det-virker.avif" type="image/avif">
+                        <img src="./resources/images/app-trin-4-mac-det-virker.png" alt="NORAs startside på Mac med rød ramme om knappen Flyt NORA" width="1040" height="660" loading="lazy">
+                    </picture>
+                <p>Får du en ny computer, så klik på "Brug NORA på en anden computer" i Indstillinger på den gamle. Brug så den samme kode på den nye.</p>
             </div>
         </section>
 
         <!-- AI -->
         <section id="ai">
             <h2>Skal jeg bruge AI?</h2>
-            <p>Nej. NORA starter uden AI. Ønsker du at bruge AI, så følg guiden "Forbind til AI" inde i NORA (Startside → Guides). Den guide er kun til Mac indtil videre. Bruger du AI, bliver de noter, du beder om hjælp til, sendt til ChatGPT eller Claude.</p>
+            <p>Nej. NORA starter uden AI. Ønsker du at bruge AI, så åbn en note, og klik på "✨ AI". Du logger ind med din egen konto. Bruger du AI, bliver de noter, du beder om hjælp til, sendt til den AI, du har valgt, fx ChatGPT eller Claude. Claude og Google kræver, at du er 18. ChatGPT kræver en forælders ja, hvis du er under 18.</p>
         </section>
 
         <!-- hjælp -->
@@ -231,8 +271,17 @@
             <p>Jeg er inspireret af bøgerne "Make It Stick" (læring), "Limitless" (hukommelse og studieteknik) og "Getting Things Done" (orden og overblik).</p>
         </details>
 
+        <!-- privatliv. Gælder først, når serveren er sat op (app/moduler/en-computer/TEKSTER.md) -->
+        <details class="tankerne" id="privatliv">
+            <summary>Dine noter og dine oplysninger</summary>
+            <p><strong>Pas på dine noter.</strong> Går computeren i stykker, er noterne væk, hvis de kun ligger dér. Vælg derfor en mappe i OneDrive, iCloud eller Google Drev under "Dine noter" i Indstillinger, eller lav selv en kopi en gang imellem.</p>
+            <p><strong>Det gemmer jeg.</strong> Din kode har et antal pladser. For at tælle dem gemmer min server koden, et nummer for din computer og datoen, hvor NORA sidst meldte sig. Den får ikke dit navn, din mail eller dine noter. Jeg har en liste over, hvem jeg har givet en kode til.</p>
+            <p><strong>Det bliver slettet.</strong> Pladsen slettes, når du giver den fri, eller når NORA ikke har været brugt i 90 dage. Alt om koden slettes 30 dage efter, at den er udløbet.</p>
+            <p>Serveren drives af Cloudflare, og listen over pladser ligger i EU. Som ved alle hjemmesider kan de, der driver serverne, se din IP-adresse. Jeg gemmer den ikke. Vil du se eller have slettet det, jeg har om dig, så <a class="link" href="#hjaelp">skriv til mig</a>. Du kan klage til Datatilsynet.</p>
+        </details>
+
         <footer>
-            <p class="lille">NORA må kun bruges med tilladelse fra mig. NORA er et privat projekt og er ikke lavet af Obsidian.</p>
+            <p class="lille">NORA må kun bruges med tilladelse fra mig. NORA er et privat projekt.</p>
         </footer>
     </main>
 

@@ -431,3 +431,12 @@ footer {
         font-size: 1rem;
     }
 }
+
+/* billeder af NORA i lys og mørk. Kun det, der passer til knappen øverst, vises */
+.moerk, body.dark-mode .lys {
+    display: none;
+}
+
+body.dark-mode .moerk {
+    display: block;
+}
