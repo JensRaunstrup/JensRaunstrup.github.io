@@ -441,39 +441,6 @@ body.dark-mode .moerk {
     display: block;
 }
 
-/* hentknapper, før programmet kan hentes. Bruges ikke, når knapperne er links */
-.hent-knap--to {
-    flex-direction: column;
-    gap: 0.2rem;
-}
-
-.hent-knap--to small {
-    font-size: 0.95rem;
-    font-weight: 400;
-}
-
-.hent-knap--snart {
-    opacity: 0.55;
-    flex-direction: column;
-    gap: 0.2rem;
-    cursor: default;
-}
-
-.hent-knap--snart small {
-    font-size: 0.95rem;
-    font-weight: 400;
-}
-
-.hent-knap--snart:hover {
-    background-color: black;
-    color: white;
-}
-
-body.dark-mode .hent-knap--snart:hover {
-    background-color: white;
-    color: black;
-}
-
 /* mobil: Windows og Mac på samme linje (Bo, 28. dec.) */
 @media only screen and (max-width: 599px) {
     .hent-knapper {
