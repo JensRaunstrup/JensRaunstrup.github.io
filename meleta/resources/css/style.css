@@ -442,7 +442,18 @@ body.dark-mode .moerk {
 }
 
 /* hentknapper, før programmet kan hentes. Bruges ikke, når knapperne er links */
+.hent-knap--to {
+    flex-direction: column;
+    gap: 0.2rem;
+}
+
+.hent-knap--to small {
+    font-size: 0.95rem;
+    font-weight: 400;
+}
+
 .hent-knap--snart {
+    opacity: 0.55;
     flex-direction: column;
     gap: 0.2rem;
     cursor: default;

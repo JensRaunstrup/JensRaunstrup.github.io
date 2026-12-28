@@ -235,6 +235,25 @@ a {
     background-image: url("../images/Rocket\ Rodeo.png");
 }
 
+/* Meleta section */
+.projectsList .meleta {
+    background-image: url("../images/lightBlackPaper.avif");
+}
+
+.meleta h3 {
+    margin: 0px;
+    padding-top: 1.8rem;
+    padding-bottom: 1.8rem;
+}
+
+.projectsList .meleta:hover {
+    filter: brightness(80%);
+}
+
+.meleta:active {
+    -webkit-tap-highlight-color: transparent;
+}
+
 
 
 /* below taken from w3 schools */
