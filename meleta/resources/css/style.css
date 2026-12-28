@@ -343,11 +343,18 @@ section, .tankerne {
     margin-top: 2.5rem;
     background-color: var(--boks-color);
     border-radius: 1rem;
-    padding: 1rem 1.25rem;
+    padding: 0 1.25rem;
 }
 
+.tankerne[open] {
+    padding-bottom: 1rem;
+}
+
+/* hele det grå felt kan klikkes, ikke kun teksten */
 .tankerne summary {
     cursor: pointer;
+    margin: 0 -1.25rem;
+    padding: 1rem 1.25rem;
     font-weight: 600;
     font-size: 1.2rem;
 }
@@ -466,4 +473,21 @@ body.dark-mode .moerk {
 .computer video:fullscreen {
     width: 100%;
     height: 100%;
+}
+
+/* det, de fleste kan springe over i guiderne */
+.trin .ekstra {
+    color: var(--navigation-color);
+    font-size: 1rem;
+}
+
+/* foldet hjælp under "Gik du i stå?" */
+.hjaelp .tankerne {
+    text-align: left;
+}
+
+.hjaelp .tankerne img {
+    display: block;
+    border-radius: 0.5rem;
+    border: 1px solid var(--kant-color);
 }
