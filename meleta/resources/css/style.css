@@ -452,3 +452,21 @@ body.dark-mode .moerk {
         font-size: 1.2rem;
     }
 }
+
+/* videoen ligger i skærmen på den bærbare. Tallene passer til app-computer-*.png (1228 x 725) */
+.computer {
+    position: relative;
+}
+
+.computer img {
+    display: block;
+}
+
+.computer video {
+    position: absolute;
+    left: 12.1%;
+    top: 4.2%;
+    width: 75.9%;
+    height: 72.3%;
+    background-color: black;
+}
