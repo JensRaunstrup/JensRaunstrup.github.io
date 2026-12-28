@@ -62,3 +62,15 @@ if (video) {
         }
     });
 }
+
+// Et link til et foldet afsnit (fx #windows) folder det ud
+const foldUd = (hash) => {
+    const el = hash.length > 1 && document.getElementById(hash.slice(1));
+    if (el && el.tagName === "DETAILS") {
+        el.open = true;
+        el.scrollIntoView();
+    }
+};
+
+document.querySelectorAll('a[href^="#"]').forEach((a) => a.addEventListener("click", () => setTimeout(() => foldUd(a.hash))));
+foldUd(location.hash);

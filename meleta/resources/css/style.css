@@ -206,17 +206,26 @@ body.dark-mode .hent-knap:hover, body.dark-mode .mail-knap:hover {
     font-weight: 500;
 }
 
-/* de 4 trin */
-.trin {
-    background-color: var(--boks-color);
-    border-radius: 1rem;
-    padding: 0.25rem 1.25rem 1rem 1.25rem;
+/* guiderne: et trin er en hvid boks inde i den foldede knap */
+.guide {
     margin-top: 1.25rem;
+}
+
+.trin {
+    background-color: var(--bg-color);
+    border: 1px solid var(--kant-color);
+    border-radius: 0.75rem;
+    padding: 0.25rem 1.25rem 1rem 1.25rem;
+    margin: 1.25rem 0 2.5rem 0;
+}
+
+.trin:last-child {
+    margin-bottom: 0.5rem;
 }
 
 .trin img {
     display: block;
-    margin: 1rem auto 0.5rem auto;
+    margin: 1rem auto 2rem auto;
     border-radius: 0.5rem;
     border: 1px solid var(--kant-color);
 }
@@ -227,7 +236,7 @@ body.dark-mode .hent-knap:hover, body.dark-mode .mail-knap:hover {
 
 /* sådan ser det ud */
 figure {
-    margin: 1.5rem 0;
+    margin: 1.5rem 0 3rem 0;
 }
 
 figure img {
@@ -250,20 +259,6 @@ figcaption {
 .billede-hint {
     text-align: center;
     margin-top: 0;
-}
-
-/* Windows og Mac i trin 2: hver sin tydelige boks */
-.system {
-    background-color: var(--bg-color);
-    border: 1px solid var(--kant-color);
-    border-radius: 0.75rem;
-    padding: 0.25rem 1rem 0.75rem 1rem;
-    margin-top: 1.25rem;
-}
-
-.system h4 {
-    font-size: 1.4rem;
-    margin: 0.75rem 0 0 0;
 }
 
 /* navigation: en boks på smalle skærme, fast i venstre side på brede (som på notes-siden) */
@@ -314,11 +309,7 @@ figcaption {
     padding-left: 1rem;
 }
 
-.navigation__under--dyb {
-    padding-left: 2rem;
-}
-
-section, .trin, .system {
+section, .tankerne {
     scroll-margin-top: 1rem;
 }
 
